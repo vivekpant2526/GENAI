@@ -61,6 +61,42 @@ async function getWeather({ city }) {
   }
 }
 
+async function webSearch({ query }) {
+  console.log(`  Searching: "${query}"`);
+
+  try {
+    const res = await fetch("https://api.tavily.com/search", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${process.env.TAVILY_API_KEY}`,
+      },
+      body: JSON.stringify({
+        query,
+        search_depth: "basic", // 1 credit per search
+        max_results: 5,
+      }),
+    });
+
+    if (!res.ok) return { error: `Search API error: ${res.status}` };
+
+    const data = await res.json();
+
+    // Show which URLs were found
+    for (const r of data.results) {
+      console.log(`  🔗 ${r.title} → ${r.url}`);
+    }
+
+    return data.results.map((r) => ({
+      title: r.title,
+      url: r.url,
+      content: r.content,
+    }));
+  } catch (err) {
+    return { error: `Request failed: ${err.message}` };
+  }
+}
+
 const weatherFunction = {
   type: "function",
   name: "getWeather",
@@ -96,8 +132,26 @@ const cryptoFunction = {
   },
 };
 
-const toolFns = { getWeather, getCryptoInfo};
-const tools = [weatherFunction, cryptoFunction];
+const searchFunction = {
+  type: "function",
+  name: "webSearch",
+  description:
+    "Searches the web for current information: news, recent events, facts, or anything " +
+    "not covered by the other tools. Do NOT use for weather or crypto prices.",
+  parameters: {
+    type: "object",
+    properties: {
+      query: {
+        type: "string",
+        description: "A short, specific search query, e.g. 'India vs Australia cricket result today'",
+      },
+    },
+    required: ["query"],
+  },
+};
+
+const toolFns = { getWeather, getCryptoInfo, webSearch};
+const tools = [weatherFunction, cryptoFunction, searchFunction];
 
 let lastInteractionId = null; // keeps memory across questions
 
@@ -148,6 +202,6 @@ while (true) {
     const answer = await runAgent(question);
     console.log(`\nAgent: ${answer}`);
   } catch (err) {
-    console.log(`\n⚠️ Error: ${err.message}`);
+    console.log(`\nError: ${err.message}`);
   }
 }
