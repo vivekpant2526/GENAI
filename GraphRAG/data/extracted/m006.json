@@ -1,0 +1,31 @@
+{
+  "movieId": "m006",
+  "title": "Bhooth Bangla",
+  "releaseDate": "2026-04-17",
+  "directors": [
+    "Priyadarshan"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Paresh Rawal",
+    "Tabu",
+    "Wamiqa Gabbi",
+    "Rajpal Yadav",
+    "Mithila Palkar",
+    "Jisshu Sengupta"
+  ],
+  "companies": [
+    "Balaji Motion Pictures",
+    "Cape of Good Films"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

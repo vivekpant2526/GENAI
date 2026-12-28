@@ -1,0 +1,30 @@
+{
+  "movieId": "m008",
+  "title": "Main Vaapas Aaunga",
+  "releaseDate": "2026-06-12",
+  "directors": [
+    "Imtiaz Ali"
+  ],
+  "actors": [
+    "Naseeruddin Shah",
+    "Diljit Dosanjh",
+    "Sharvari",
+    "Vedang Raina"
+  ],
+  "companies": [
+    "Applause Entertainment",
+    "Window Seat Films",
+    "Birla Studios"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Family",
+    "History"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

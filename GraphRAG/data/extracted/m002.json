@@ -1,0 +1,30 @@
+{
+  "movieId": "m002",
+  "title": "Border 2",
+  "releaseDate": "2026-01-23",
+  "directors": [
+    "Anurag Singh"
+  ],
+  "actors": [
+    "Sunny Deol",
+    "Varun Dhawan",
+    "Diljit Dosanjh",
+    "Ahan Shetty",
+    "Mona Singh",
+    "Sonam Bajwa"
+  ],
+  "companies": [
+    "T-Series Films",
+    "J. P. Films"
+  ],
+  "genres": [
+    "War"
+  ],
+  "themes": [
+    "Friendship",
+    "Patriotism",
+    "War"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Border (1997)"
+}

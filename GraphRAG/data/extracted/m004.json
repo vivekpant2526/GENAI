@@ -1,0 +1,30 @@
+{
+  "movieId": "m004",
+  "title": "Assi",
+  "releaseDate": "2026-02-20",
+  "directors": [
+    "Anubhav Sinha"
+  ],
+  "actors": [
+    "Taapsee Pannu",
+    "Kani Kusruti",
+    "Revathy",
+    "Manoj Pahwa",
+    "Kumud Mishra",
+    "Mohammed Zeeshan Ayyub"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Benaras Media Works"
+  ],
+  "genres": [
+    "Legal",
+    "Drama"
+  ],
+  "themes": [
+    "Justice",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

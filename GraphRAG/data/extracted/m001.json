@@ -1,0 +1,28 @@
+{
+  "movieId": "m001",
+  "title": "Ikkis",
+  "releaseDate": "2026-01-01",
+  "directors": [
+    "Sriram Raghavan"
+  ],
+  "actors": [
+    "Agastya Nanda",
+    "Dharmendra",
+    "Jaideep Ahlawat",
+    "Simar Bhatia"
+  ],
+  "companies": [
+    "Maddock Films"
+  ],
+  "genres": [
+    "Biographical",
+    "War"
+  ],
+  "themes": [
+    "War",
+    "Patriotism",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

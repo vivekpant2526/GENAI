@@ -1,0 +1,27 @@
+{
+  "movieId": "m009",
+  "title": "Cocktail 2",
+  "releaseDate": "2026-06-19",
+  "directors": [
+    "Homi Adajania"
+  ],
+  "actors": [
+    "Shahid Kapoor",
+    "Kriti Sanon",
+    "Rashmika Mandanna"
+  ],
+  "companies": [
+    "Maddock Films",
+    "Luv Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Friendship"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Cocktail (2012)"
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m003",
+  "title": "Mardaani 3",
+  "releaseDate": "2026-01-30",
+  "directors": [
+    "Abhiraj Minawala"
+  ],
+  "actors": [
+    "Rani Mukerji",
+    "Janki Bodiwala",
+    "Mallika Prasad",
+    "Jisshu Sengupta"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Justice"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Mardaani 2 (2019)"
+}

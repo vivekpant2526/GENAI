@@ -1,0 +1,1056 @@
+{
+  "source": "bollywood_movies_graphrag.pdf",
+  "chunking": "one-film-per-chunk",
+  "chunks": [
+    {
+      "movieId": "m001",
+      "title": "Ikkis",
+      "pageNumber": 1,
+      "text": "Ikkis\nIkkis is a biographical and war film directed by Sriram Raghavan. It was released on 1 January 2026. The film stars Agastya Nanda, Dharmendra, Jaideep Ahlawat and Simar Bhatia. It was produced by Maddock Films. Young tank officer Arun Khetarpal is killed in the 1971 Battle of Basantar, and decades later his father travels to Pakistan, where a former enemy officer hosts him. The main themes are war, patriotism and family."
+    },
+    {
+      "movieId": "m002",
+      "title": "Border 2",
+      "pageNumber": 1,
+      "text": "Border 2\nDirected by Anurag Singh, Border 2 is a war film that was released on 23 January 2026. The film is a sequel to Border (1997). The film stars Sunny Deol, Varun Dhawan, Diljit Dosanjh, Ahan Shetty, Mona Singh and Sonam Bajwa. It was produced by T-Series Films and J. P. Films. Three friends from the same academy serve in the army, the navy and the air force during the 1971 war with Pakistan. The story deals with war, patriotism and friendship."
+    },
+    {
+      "movieId": "m003",
+      "title": "Mardaani 3",
+      "pageNumber": 1,
+      "text": "Mardaani 3\nMardaani 3 was released on 30 January 2026. It is an action and thriller film directed by Abhiraj Minawala. The film is a sequel to Mardaani 2 (2019). The film stars Rani Mukerji, Janki Bodiwala, Mallika Prasad and Jisshu Sengupta. It was produced by Yash Raj Films. Police officer Shivani Shivaji Roy investigates the abduction of a diplomat's daughter and uncovers a network that has taken 93 girls. The main themes are crime and justice."
+    },
+    {
+      "movieId": "m004",
+      "title": "Assi",
+      "pageNumber": 1,
+      "text": "Assi\nAssi is a legal and drama film directed by Anubhav Sinha. It was released on 20 February 2026. It was produced by T-Series Films and Benaras Media Works. The main cast includes Taapsee Pannu, Kani Kusruti, Revathy, Manoj Pahwa, Kumud Mishra and Mohammed Zeeshan Ayyub. A determined lawyer in Delhi represents a schoolteacher who survived an assault, and the trial becomes national news. The story deals with justice and crime."
+    },
+    {
+      "movieId": "m005",
+      "title": "Dhurandhar: The Revenge",
+      "pageNumber": 1,
+      "text": "Dhurandhar: The Revenge\nDirected by Aditya Dhar, Dhurandhar: The Revenge is a spy and action film that was released on 19 March 2026. The film is a sequel to Dhurandhar (2025). It was produced by Jio Studios and B62 Studios. The main cast includes Ranveer Singh, Arjun Rampal, Sanjay Dutt, R. Madhavan, Sara Arjun and Rakesh Bedi. Jaskirat Singh Rangi, recruited by Indian intelligence after his family is destroyed, works undercover against criminal and terror networks in Karachi. The main themes are espionage, revenge and patriotism."
+    },
+    {
+      "movieId": "m006",
+      "title": "Bhooth Bangla",
+      "pageNumber": 2,
+      "text": "Bhooth Bangla\nBhooth Bangla was released on 17 April 2026. It is a horror and comedy film directed by Priyadarshan. It was produced by Balaji Motion Pictures and Cape of Good Films. The main cast includes Akshay Kumar, Paresh Rawal, Tabu, Wamiqa Gabbi, Rajpal Yadav, Mithila Palkar and Jisshu Sengupta. Arjun Acharya restores a palace for his half-sister's wedding, although legend says a demon there preys on newly married women. The story deals with the supernatural and family."
+    },
+    {
+      "movieId": "m007",
+      "title": "Pati Patni Aur Woh Do",
+      "pageNumber": 2,
+      "text": "Pati Patni Aur Woh Do\nPati Patni Aur Woh Do is a romance and comedy film directed by Mudassar Aziz. It was released on 15 May 2026. The film is a spiritual sequel to Pati Patni Aur Woh (2019). Ayushmann Khurrana, Sara Ali Khan, Wamiqa Gabbi and Rakul Preet Singh play the main roles. The film was produced by T-Series Films and B. R. Studios. A forest department official pretends to be a woman's lover in order to help a couple, and mistaken identities follow. The main themes are marriage and deception."
+    },
+    {
+      "movieId": "m008",
+      "title": "Main Vaapas Aaunga",
+      "pageNumber": 2,
+      "text": "Main Vaapas Aaunga\nDirected by Imtiaz Ali, Main Vaapas Aaunga is a romance and drama film that was released on 12 June 2026. Naseeruddin Shah, Diljit Dosanjh, Sharvari and Vedang Raina play the main roles. The film was produced by Applause Entertainment, Window Seat Films and Birla Studios. A man looks into the past of his dying grandfather, whose romance was torn apart by the Partition of British India. The story deals with love, family and history."
+    },
+    {
+      "movieId": "m009",
+      "title": "Cocktail 2",
+      "pageNumber": 2,
+      "text": "Cocktail 2\nCocktail 2 was released on 19 June 2026. It is a romance and comedy film directed by Homi Adajania. The film is a spiritual sequel to Cocktail (2012). Shahid Kapoor, Kriti Sanon and Rashmika Mandanna play the main roles. The film was produced by Maddock Films and Luv Films. During a trip to Sicily, a woman asks her friend to flirt with her long-time partner to test his commitment, and the friend falls for him. The main themes are love and friendship."
+    },
+    {
+      "movieId": "m010",
+      "title": "Drishyam: The Conclusion",
+      "pageNumber": 2,
+      "text": "Drishyam: The Conclusion\nDrishyam: The Conclusion is a crime and thriller film directed by Abhishek Pathak. It was released on 2 October 2026. The film is a sequel to Drishyam 2 (2022). The film stars Ajay Devgn, Tabu, Shriya Saran, Jaideep Ahlawat, Rajat Kapoor and Prakash Raj. It was produced by Panorama Studios and Star Studio18. Vijay Salgaonkar's closed case is reopened at the request of the victim's father, and he must protect his family again. The story deals with family, deception and crime."
+    },
+    {
+      "movieId": "m011",
+      "title": "Fateh",
+      "pageNumber": 3,
+      "text": "Fateh\nDirected by Sonu Sood, Fateh is an action and thriller film that was released on 10 January 2025. The film stars Sonu Sood, Naseeruddin Shah and Jacqueline Fernandez. It was produced by Zee Studios and Shakti Sagar Productions. A former special operations officer takes on a cybercrime syndicate after a young woman goes missing. The main themes are crime and justice."
+    },
+    {
+      "movieId": "m012",
+      "title": "Azaad",
+      "pageNumber": 3,
+      "text": "Azaad\nAzaad was released on 17 January 2025. It is a historical and adventure film directed by Abhishek Kapoor. The film stars Ajay Devgn, Diana Penty, Aaman Devgan, Rasha Thadani, Mohit Malik and Piyush Mishra. It was produced by RSVP Movies and Guy in the Sky Pictures. In British-ruled India, a stable boy forms a bond with a rebel leader's spirited horse. The story deals with history and friendship."
+    },
+    {
+      "movieId": "m013",
+      "title": "Sky Force",
+      "pageNumber": 3,
+      "text": "Sky Force\nSky Force is a war and action film directed by Sandeep Kewlani and Abhishek Anil Kapur. It was released on 24 January 2025. It was produced by Jio Studios, Maddock Films and Leo Films. The main cast includes Akshay Kumar, Veer Pahariya, Sara Ali Khan and Nimrat Kaur. After the 1965 air strike on Sargodha, an Indian Air Force officer spends years searching for the truth about a missing pilot. The main themes are war and patriotism."
+    },
+    {
+      "movieId": "m014",
+      "title": "Deva",
+      "pageNumber": 3,
+      "text": "Deva\nDirected by Rosshan Andrrews, Deva is an action and thriller film that was released on 31 January 2025. It was produced by Zee Studios and Roy Kapur Films. The main cast includes Shahid Kapoor and Pooja Hegde. A hot-headed police officer loses his memory in an accident and must again solve the murder of his friend. The story deals with crime and identity."
+    },
+    {
+      "movieId": "m015",
+      "title": "Loveyapa",
+      "pageNumber": 3,
+      "text": "Loveyapa\nLoveyapa was released on 7 February 2025. It is a romance and comedy film directed by Advait Chandan. It was produced by Zee Studios, Phantom Studios and AGS Entertainment. The main cast includes Junaid Khan and Khushi Kapoor. A young couple must swap phones before they can marry, and hidden secrets come out. The main themes are love and deception."
+    },
+    {
+      "movieId": "m016",
+      "title": "Chhaava",
+      "pageNumber": 3,
+      "text": "Chhaava\nChhaava is a historical and action film directed by Laxman Utekar. It was released on 14 February 2025. Vicky Kaushal, Rashmika Mandanna and Akshaye Khanna play the main roles. The film was produced by Maddock Films. Maratha ruler Sambhaji leads the resistance against the Mughal emperor Aurangzeb after the death of Shivaji. The story deals with history, war and patriotism."
+    },
+    {
+      "movieId": "m017",
+      "title": "Mere Husband Ki Biwi",
+      "pageNumber": 4,
+      "text": "Mere Husband Ki Biwi\nDirected by Mudassar Aziz, Mere Husband Ki Biwi is a romance and comedy film that was released on 21 February 2025. Arjun Kapoor, Rakul Preet Singh and Bhumi Pednekar play the main roles. The film was produced by Pooja Entertainment. A divorced man is ready to move on with a new partner when his former wife loses her memory of the separation. The main themes are love and marriage."
+    },
+    {
+      "movieId": "m018",
+      "title": "Superboys of Malegaon",
+      "pageNumber": 4,
+      "text": "Superboys of Malegaon\nSuperboys of Malegaon was released on 28 February 2025. It is a comedy and drama film directed by Reema Kagti. Adarsh Gourav, Vineet Kumar Singh, Shashank Arora and Anuj Singh Duhan play the main roles. The film was produced by Amazon MGM Studios, Excel Entertainment and Tiger Baby Films. Amateur filmmaker Nasir Shaikh and his friends make a low-budget film in the town of Malegaon. The story deals with friendship and ambition."
+    },
+    {
+      "movieId": "m019",
+      "title": "The Diplomat",
+      "pageNumber": 4,
+      "text": "The Diplomat\nThe Diplomat is a drama and thriller film directed by Shivam Nair. It was released on 14 March 2025. The film stars John Abraham, Sadia Khateeb, Revathy and Kumud Mishra. It was produced by T-Series Films, JA Entertainment, Wakaoo Films and Fortune Pictures. Indian diplomat J. P. Singh works to bring home an Indian woman who was forced into marriage in Pakistan. The main themes are patriotism and survival."
+    },
+    {
+      "movieId": "m020",
+      "title": "Sikandar",
+      "pageNumber": 4,
+      "text": "Sikandar\nDirected by A. R. Murugadoss, Sikandar is an action and drama film that was released on 30 March 2025. The film stars Salman Khan, Rashmika Mandanna, Kajal Aggarwal, Sathyaraj and Prateik Babbar. It was produced by Nadiadwala Grandson Entertainment and Salman Khan Films. A wealthy man from Rajkot seeks out the people who received his late wife's donated organs and confronts those who threaten them. The story deals with grief and justice."
+    },
+    {
+      "movieId": "m021",
+      "title": "Jaat",
+      "pageNumber": 4,
+      "text": "Jaat\nJaat was released on 10 April 2025. It is an action film directed by Gopichand Malineni. The film stars Sunny Deol, Randeep Hooda, Regina Cassandra and Saiyami Kher. It was produced by Mythri Movie Makers and People Media Factory. A stranger passing through coastal Andhra Pradesh takes on a crime lord who terrorises the local villages. The main themes are justice and crime."
+    },
+    {
+      "movieId": "m022",
+      "title": "Kesari Chapter 2",
+      "pageNumber": 4,
+      "text": "Kesari Chapter 2\nKesari Chapter 2 is a historical and legal film directed by Karan Singh Tyagi. It was released on 18 April 2025. The film is a spiritual sequel to Kesari (2019). It was produced by Dharma Productions, Cape of Good Films and Leo Media Collective. The main cast includes Akshay Kumar, R. Madhavan and Ananya Panday. Lawyer C. Sankaran Nair takes the British Empire to court over the Jallianwala Bagh massacre. The story deals with history, justice and patriotism."
+    },
+    {
+      "movieId": "m023",
+      "title": "Ground Zero",
+      "pageNumber": 5,
+      "text": "Ground Zero\nDirected by Tejas Prabha Vijay Deoskar, Ground Zero is an action and thriller film that was released on 25 April 2025. It was produced by Excel Entertainment, Dreamzkrraft Entertainment and Talisman Films. The main cast includes Emraan Hashmi, Sai Tamhankar, Zoya Hussain, Mukesh Tiwari and Lalit Prabhakar. Border Security Force officer Narendra Nath Dhar Dubey hunts a terrorist commander in Kashmir. The main themes are patriotism and espionage."
+    },
+    {
+      "movieId": "m024",
+      "title": "Raid 2",
+      "pageNumber": 5,
+      "text": "Raid 2\nRaid 2 was released on 1 May 2025. It is a crime and thriller film directed by Raj Kumar Gupta. The film is a sequel to Raid (2018). It was produced by T-Series Films and Panorama Studios. The main cast includes Ajay Devgn, Riteish Deshmukh and Vaani Kapoor. Income tax officer Amay Patnaik targets a politician who is loved by the public but hides illegal wealth. The story deals with corruption and justice."
+    },
+    {
+      "movieId": "m025",
+      "title": "Bhool Chuk Maaf",
+      "pageNumber": 5,
+      "text": "Bhool Chuk Maaf\nBhool Chuk Maaf is a romance and comedy film directed by Karan Sharma. It was released on 23 May 2025. Rajkummar Rao and Wamiqa Gabbi play the main roles. The film was produced by Amazon MGM Studios and Maddock Films. A groom from Varanasi becomes stuck in a time loop on the day before his wedding. The main themes are marriage and love."
+    },
+    {
+      "movieId": "m026",
+      "title": "Housefull 5",
+      "pageNumber": 5,
+      "text": "Housefull 5\nDirected by Tarun Mansukhani, Housefull 5 is a comedy and mystery film that was released on 6 June 2025. The film is a sequel to Housefull 4 (2019). Akshay Kumar, Riteish Deshmukh, Abhishek Bachchan, Sanjay Dutt, Nana Patekar, Jackie Shroff, Jacqueline Fernandez and Sonam Bajwa play the main roles. The film was produced by Nadiadwala Grandson Entertainment. Several men claim to be the heir to a billionaire's fortune on a cruise ship where a murder takes place. The story deals with deception and crime."
+    },
+    {
+      "movieId": "m027",
+      "title": "Sitaare Zameen Par",
+      "pageNumber": 5,
+      "text": "Sitaare Zameen Par\nSitaare Zameen Par was released on 20 June 2025. It is a sports and comedy film directed by R. S. Prasanna. The film is a spiritual sequel to Taare Zameen Par (2007). Aamir Khan and Genelia Deshmukh play the main roles. The film was produced by Aamir Khan Productions. A suspended basketball coach is ordered to train a team of players with intellectual disabilities. The main themes are sports and social change."
+    },
+    {
+      "movieId": "m028",
+      "title": "Maa",
+      "pageNumber": 5,
+      "text": "Maa\nMaa is a horror film directed by Vishal Furia. It was released on 27 June 2025. The film stars Kajol, Ronit Roy, Indraneil Sengupta and Kherin Sharma. It was produced by Jio Studios, Devgn Films and Panorama Studios. A mother fights a demonic curse to save her daughter in their ancestral village. The story deals with the supernatural and family."
+    },
+    {
+      "movieId": "m029",
+      "title": "Metro... In Dino",
+      "pageNumber": 6,
+      "text": "Metro... In Dino\nDirected by Anurag Basu, Metro... In Dino is a romance and musical film that was released on 4 July 2025. The film is a spiritual sequel to Life in a... Metro (2007). The film stars Aditya Roy Kapur, Sara Ali Khan, Anupam Kher, Neena Gupta, Pankaj Tripathi, Konkona Sen Sharma, Ali Fazal and Fatima Sana Shaikh. It was produced by T-Series Films and Anurag Basu Productions. Couples of different ages deal with love and relationships across Indian cities. The main themes are love and marriage."
+    },
+    {
+      "movieId": "m030",
+      "title": "Maalik",
+      "pageNumber": 6,
+      "text": "Maalik\nMaalik was released on 11 July 2025. It is an action and crime film directed by Pulkit. The film stars Rajkummar Rao, Manushi Chhillar and Prosenjit Chatterjee. It was produced by Tips Industries and Northern Lights Films. A farmer's son rises to become a feared gangster in Allahabad. The story deals with crime and ambition."
+    },
+    {
+      "movieId": "m031",
+      "title": "Saiyaara",
+      "pageNumber": 6,
+      "text": "Saiyaara\nSaiyaara is a romance and musical film directed by Mohit Suri. It was released on 18 July 2025. It was produced by Yash Raj Films. The main cast includes Ahaan Panday and Aneet Padda. An aspiring singer falls in love with a young writer who develops early-onset Alzheimer's disease. The main themes are love and ambition."
+    },
+    {
+      "movieId": "m032",
+      "title": "Dhadak 2",
+      "pageNumber": 6,
+      "text": "Dhadak 2\nDirected by Shazia Iqbal, Dhadak 2 is a romance and drama film that was released on 1 August 2025. The film is a spiritual sequel to Dhadak (2018). It was produced by Zee Studios, Dharma Productions and Cloud 9 Pictures. The main cast includes Siddhant Chaturvedi and Triptii Dimri. Two law students fall in love and face violent opposition because of caste. The story deals with love and social change."
+    },
+    {
+      "movieId": "m033",
+      "title": "Son of Sardaar 2",
+      "pageNumber": 6,
+      "text": "Son of Sardaar 2\nSon of Sardaar 2 was released on 1 August 2025. It is a comedy and action film directed by Vijay Kumar Arora. The film is a spiritual sequel to Son of Sardaar (2012). It was produced by Jio Studios, Devgn Films and YRV Studios. The main cast includes Ajay Devgn, Mrunal Thakur and Ravi Kishan. Jassi travels to Scotland to reunite with his wife and is drawn into pretending to be a young woman's father. The main themes are deception and family."
+    },
+    {
+      "movieId": "m034",
+      "title": "War 2",
+      "pageNumber": 7,
+      "text": "War 2\nWar 2 is a spy and action film directed by Ayan Mukerji. It was released on 14 August 2025. The film is a sequel to War (2019). Hrithik Roshan, N. T. Rama Rao Jr. and Kiara Advani play the main roles. The film was produced by Yash Raj Films. Former agent Kabir has gone rogue, and a special officer with links to his past is sent to stop him. The story deals with espionage and patriotism."
+    },
+    {
+      "movieId": "m035",
+      "title": "Param Sundari",
+      "pageNumber": 7,
+      "text": "Param Sundari\nDirected by Tushar Jalota, Param Sundari is a romance and comedy film that was released on 29 August 2025. Sidharth Malhotra and Janhvi Kapoor play the main roles. The film was produced by Maddock Films. A young man from Delhi travels to Kerala to meet the woman a matchmaking app has chosen for him. The main theme is love."
+    },
+    {
+      "movieId": "m036",
+      "title": "Baaghi 4",
+      "pageNumber": 7,
+      "text": "Baaghi 4\nBaaghi 4 was released on 5 September 2025. It is an action and thriller film directed by A. Harsha. The film is a sequel to Baaghi 3 (2020). Tiger Shroff, Sanjay Dutt, Sonam Bajwa and Harnaaz Sandhu play the main roles. The film was produced by Nadiadwala Grandson Entertainment. A man who survives an accident mourns a woman whom everyone around him says never existed. The story deals with love, grief and revenge."
+    },
+    {
+      "movieId": "m037",
+      "title": "Jolly LLB 3",
+      "pageNumber": 7,
+      "text": "Jolly LLB 3\nJolly LLB 3 is a legal and comedy film directed by Subhash Kapoor. It was released on 19 September 2025. The film is a sequel to Jolly LLB 2 (2017). The film stars Akshay Kumar, Arshad Warsi, Saurabh Shukla, Huma Qureshi, Amrita Rao and Gajraj Rao. It was produced by Star Studio18 and Kangra Talkies. Two rival lawyers who share the name Jolly end up fighting for farmers whose land has been taken. The main themes are justice and corruption."
+    },
+    {
+      "movieId": "m038",
+      "title": "Homebound",
+      "pageNumber": 7,
+      "text": "Homebound\nDirected by Neeraj Ghaywan, Homebound is a drama film that was released on 26 September 2025. The film stars Ishaan Khatter, Vishal Jethwa and Janhvi Kapoor. It was produced by Dharma Productions. Two childhood friends from a north Indian village hope that police jobs will bring them the dignity they are denied. The story deals with friendship and social change."
+    },
+    {
+      "movieId": "m039",
+      "title": "Sunny Sanskari Ki Tulsi Kumari",
+      "pageNumber": 7,
+      "text": "Sunny Sanskari Ki Tulsi Kumari\nSunny Sanskari Ki Tulsi Kumari was released on 2 October 2025. It is a romance and comedy film directed by Shashank Khaitan. The film stars Varun Dhawan, Janhvi Kapoor, Sanya Malhotra and Rohit Saraf. It was produced by Dharma Productions and Mentor Disciple Entertainment. Two people whose former partners are marrying each other pretend to be a couple to win them back. The main themes are love and deception."
+    },
+    {
+      "movieId": "m040",
+      "title": "Ek Deewane Ki Deewaniyat",
+      "pageNumber": 8,
+      "text": "Ek Deewane Ki Deewaniyat\nEk Deewane Ki Deewaniyat is a romance and drama film directed by Milap Zaveri. It was released on 21 October 2025. It was produced by Desi Movies Factory and Play DMF. The main cast includes Harshvardhan Rane and Sonam Bajwa. A powerful politician becomes obsessed with an actress who refuses his love. The story deals with love and obsession."
+    },
+    {
+      "movieId": "m041",
+      "title": "Thamma",
+      "pageNumber": 8,
+      "text": "Thamma\nDirected by Aditya Sarpotdar, Thamma is a horror and comedy film that was released on 21 October 2025. It was produced by Maddock Films. The main cast includes Ayushmann Khurrana, Rashmika Mandanna, Nawazuddin Siddiqui and Paresh Rawal. A journalist falls in love with a mysterious woman from a clan of vampire-like beings and becomes one of them. The main themes are the supernatural and love."
+    },
+    {
+      "movieId": "m042",
+      "title": "Haq",
+      "pageNumber": 8,
+      "text": "Haq\nHaq was released on 7 November 2025. It is a legal and drama film directed by Suparn Verma. It was produced by Junglee Pictures, Insomnia Films and Baweja Studios. The main cast includes Yami Gautam and Emraan Hashmi. A wife abandoned by her lawyer husband goes to court to claim maintenance for herself and her children. The story deals with justice, marriage and social change."
+    },
+    {
+      "movieId": "m043",
+      "title": "De De Pyaar De 2",
+      "pageNumber": 8,
+      "text": "De De Pyaar De 2\nDe De Pyaar De 2 is a romance and comedy film directed by Anshul Sharma. It was released on 14 November 2025. The film is a sequel to De De Pyaar De (2019). Ajay Devgn, R. Madhavan and Rakul Preet Singh play the main roles. The film was produced by T-Series Films and Luv Films. A middle-aged man meets the parents of his much younger girlfriend and must win their approval. The main themes are love and family."
+    },
+    {
+      "movieId": "m044",
+      "title": "Tere Ishk Mein",
+      "pageNumber": 8,
+      "text": "Tere Ishk Mein\nDirected by Aanand L. Rai, Tere Ishk Mein is a romance and drama film that was released on 28 November 2025. Dhanush and Kriti Sanon play the main roles. The film was produced by T-Series Films and Colour Yellow Productions. A hot-tempered student falls for a researcher who is studying him, and the relationship leaves lasting damage. The story deals with love and obsession."
+    },
+    {
+      "movieId": "m045",
+      "title": "Dhurandhar",
+      "pageNumber": 8,
+      "text": "Dhurandhar\nDhurandhar was released on 5 December 2025. It is a spy and action film directed by Aditya Dhar. Ranveer Singh, Akshaye Khanna, Sanjay Dutt, Arjun Rampal, R. Madhavan, Sara Arjun and Rakesh Bedi play the main roles. The film was produced by Jio Studios and B62 Studios. An undercover Indian agent infiltrates the gangs of Lyari in Karachi. The main themes are espionage, patriotism and crime."
+    },
+    {
+      "movieId": "m046",
+      "title": "Tu Meri Main Tera Main Tera Tu Meri",
+      "pageNumber": 9,
+      "text": "Tu Meri Main Tera Main Tera Tu Meri\nTu Meri Main Tera Main Tera Tu Meri is a romance and comedy film directed by Sameer Vidwans. It was released on 25 December 2025. The film stars Kartik Aaryan, Ananya Panday, Neena Gupta and Jackie Shroff. It was produced by Dharma Productions and Namah Pictures. A couple who fall in love on holiday must choose between marriage and their duty to their parents. The story deals with love and family."
+    },
+    {
+      "movieId": "m047",
+      "title": "Merry Christmas",
+      "pageNumber": 9,
+      "text": "Merry Christmas\nDirected by Sriram Raghavan, Merry Christmas is a mystery and thriller film that was released on 12 January 2024. The film stars Katrina Kaif and Vijay Sethupathi. It was produced by Tips Industries and Matchbox Pictures. Two strangers meet on Christmas Eve in Bombay, and their evening together leads to a dead body. The main themes are crime and deception."
+    },
+    {
+      "movieId": "m048",
+      "title": "Fighter",
+      "pageNumber": 9,
+      "text": "Fighter\nFighter was released on 25 January 2024. It is an action film directed by Siddharth Anand. The film stars Hrithik Roshan, Deepika Padukone, Anil Kapoor, Karan Singh Grover, Akshay Oberoi and Sanjeeda Sheikh. It was produced by Viacom18 Studios and Marflix Pictures. A team of Indian Air Force pilots responds to terrorist attacks from across the border. The story deals with patriotism and war."
+    },
+    {
+      "movieId": "m049",
+      "title": "Teri Baaton Mein Aisa Uljha Jiya",
+      "pageNumber": 9,
+      "text": "Teri Baaton Mein Aisa Uljha Jiya\nTeri Baaton Mein Aisa Uljha Jiya is a romance and science fiction film directed by Amit Joshi and Aradhana Sah. It was released on 9 February 2024. It was produced by Jio Studios and Maddock Films. The main cast includes Shahid Kapoor, Kriti Sanon, Dharmendra and Dimple Kapadia. A robotics engineer falls in love with a woman and then learns that she is a robot. The main themes are love and marriage."
+    },
+    {
+      "movieId": "m050",
+      "title": "Article 370",
+      "pageNumber": 9,
+      "text": "Article 370\nDirected by Aditya Suhas Jambhale, Article 370 is a thriller and drama film that was released on 23 February 2024. It was produced by Jio Studios and B62 Studios. The main cast includes Yami Gautam, Priyamani, Arun Govil, Vaibhav Tatwawadi and Kiran Karmarkar. An intelligence officer works in Kashmir in the period around the 2019 revocation of the region's special status. The story deals with patriotism and espionage."
+    },
+    {
+      "movieId": "m051",
+      "title": "Laapataa Ladies",
+      "pageNumber": 9,
+      "text": "Laapataa Ladies\nLaapataa Ladies was released on 1 March 2024. It is a comedy and drama film directed by Kiran Rao. It was produced by Jio Studios, Aamir Khan Productions and Kindling Pictures. The main cast includes Nitanshi Goel, Pratibha Ranta, Sparsh Srivastav, Ravi Kishan and Chhaya Kadam. Two veiled brides are accidentally swapped on a train in rural India. The main themes are identity, marriage and social change."
+    },
+    {
+      "movieId": "m052",
+      "title": "Shaitaan",
+      "pageNumber": 10,
+      "text": "Shaitaan\nShaitaan is a horror and thriller film directed by Vikas Bahl. It was released on 8 March 2024. Ajay Devgn, R. Madhavan and Jyothika play the main roles. The film was produced by Jio Studios, Devgn Films, Panorama Studios and Good Co.. A stranger uses black magic to control a teenage girl inside her family's holiday home. The story deals with the supernatural and family."
+    },
+    {
+      "movieId": "m053",
+      "title": "Yodha",
+      "pageNumber": 10,
+      "text": "Yodha\nDirected by Sagar Ambre and Pushkar Ojha, Yodha is an action and thriller film that was released on 15 March 2024. Sidharth Malhotra, Raashii Khanna and Disha Patani play the main roles. The film was produced by Amazon MGM Studios, Dharma Productions and Mentor Disciple Entertainment. A disgraced commando finds himself on board an aircraft that is hijacked. The main themes are patriotism and survival."
+    },
+    {
+      "movieId": "m054",
+      "title": "Madgaon Express",
+      "pageNumber": 10,
+      "text": "Madgaon Express\nMadgaon Express was released on 22 March 2024. It is a comedy film directed by Kunal Khemu. Divyenndu, Pratik Gandhi, Avinash Tiwary, Nora Fatehi, Upendra Limaye and Chhaya Kadam play the main roles. The film was produced by Excel Entertainment. Three childhood friends finally take their dream trip to Goa and get mixed up with drug dealers. The story deals with friendship and crime."
+    },
+    {
+      "movieId": "m055",
+      "title": "Crew",
+      "pageNumber": 10,
+      "text": "Crew\nCrew is a comedy and crime film directed by Rajesh A. Krishnan. It was released on 29 March 2024. The film stars Tabu, Kareena Kapoor Khan, Kriti Sanon and Diljit Dosanjh. It was produced by Balaji Motion Pictures and Anil Kapoor Film & Communication Network. Three flight attendants at a failing airline become involved in gold smuggling. The main themes are friendship and crime."
+    },
+    {
+      "movieId": "m056",
+      "title": "Bade Miyan Chote Miyan",
+      "pageNumber": 10,
+      "text": "Bade Miyan Chote Miyan\nDirected by Ali Abbas Zafar, Bade Miyan Chote Miyan is an action and science fiction film that was released on 11 April 2024. The film stars Akshay Kumar, Tiger Shroff, Prithviraj Sukumaran, Manushi Chhillar, Alaya F, Sonakshi Sinha and Ronit Roy. It was produced by Pooja Entertainment and AAZ Films. Two former soldiers are called back to stop a masked scientist who has stolen a powerful defence system. The story deals with patriotism and revenge."
+    },
+    {
+      "movieId": "m057",
+      "title": "Maidaan",
+      "pageNumber": 10,
+      "text": "Maidaan\nMaidaan was released on 11 April 2024. It is a sports and biographical film directed by Amit Sharma. The film stars Ajay Devgn, Priyamani and Gajraj Rao. It was produced by Zee Studios, Bayview Projects and Fresh Lime Films. Coach Syed Abdul Rahim builds the Indian football team that wins gold at the 1962 Asian Games. The main themes are sports, ambition and patriotism."
+    },
+    {
+      "movieId": "m058",
+      "title": "Do Aur Do Pyaar",
+      "pageNumber": 11,
+      "text": "Do Aur Do Pyaar\nDo Aur Do Pyaar is a romance and comedy film directed by Shirsha Guha Thakurta. It was released on 19 April 2024. It was produced by Applause Entertainment and Ellipsis Entertainment. The main cast includes Vidya Balan, Pratik Gandhi, Ileana D'Cruz and Sendhil Ramamurthy. A married couple who are both having affairs unexpectedly start to fall for each other again. The story deals with marriage and love."
+    },
+    {
+      "movieId": "m059",
+      "title": "Srikanth",
+      "pageNumber": 11,
+      "text": "Srikanth\nDirected by Tushar Hiranandani, Srikanth is a biographical and drama film that was released on 10 May 2024. It was produced by T-Series Films and Chalk N Cheese Films. The main cast includes Rajkummar Rao, Jyothika, Alaya F and Sharad Kelkar. Srikanth Bolla, who was born blind, fights the education system and becomes an industrialist. The main themes are ambition and social change."
+    },
+    {
+      "movieId": "m060",
+      "title": "Mr. & Mrs. Mahi",
+      "pageNumber": 11,
+      "text": "Mr. & Mrs. Mahi\nMr. & Mrs. Mahi was released on 31 May 2024. It is a sports and romance film directed by Sharan Sharma. It was produced by Zee Studios and Dharma Productions. The main cast includes Rajkummar Rao and Janhvi Kapoor. A failed cricketer discovers his wife's batting talent and becomes her coach. The story deals with sports, marriage and ambition."
+    },
+    {
+      "movieId": "m061",
+      "title": "Munjya",
+      "pageNumber": 11,
+      "text": "Munjya\nMunjya is a horror and comedy film directed by Aditya Sarpotdar. It was released on 7 June 2024. Sharvari, Abhay Verma and Mona Singh play the main roles. The film was produced by Maddock Films. A young man is haunted by the spirit of a boy who died with an unfulfilled wish to marry. The main themes are the supernatural and family."
+    },
+    {
+      "movieId": "m062",
+      "title": "Chandu Champion",
+      "pageNumber": 11,
+      "text": "Chandu Champion\nDirected by Kabir Khan, Chandu Champion is a sports and biographical film that was released on 14 June 2024. Kartik Aaryan plays the lead role. The film was produced by Nadiadwala Grandson Entertainment and Kabir Khan Films. Murlikant Petkar, a soldier wounded in the 1965 war, goes on to win India's first Paralympic gold medal. The story deals with sports and ambition."
+    },
+    {
+      "movieId": "m063",
+      "title": "Sarfira",
+      "pageNumber": 11,
+      "text": "Sarfira\nSarfira was released on 12 July 2024. It is a drama film directed by Sudha Kongara. Akshay Kumar, Paresh Rawal and Radhika Madan play the main roles. The film was produced by Cape of Good Films, 2D Entertainment and Abundantia Entertainment. A former air force officer struggles to start a low-cost airline that ordinary people can afford. The main themes are ambition and social change."
+    },
+    {
+      "movieId": "m064",
+      "title": "Bad Newz",
+      "pageNumber": 12,
+      "text": "Bad Newz\nBad Newz is a comedy and romance film directed by Anand Tiwari. It was released on 19 July 2024. The film stars Vicky Kaushal, Triptii Dimri, Ammy Virk and Neha Dhupia. It was produced by Amazon MGM Studios, Dharma Productions and Leo Media Collective. A woman expecting twins learns that the two babies have different fathers. The story deals with love and family."
+    },
+    {
+      "movieId": "m065",
+      "title": "Auron Mein Kahan Dum Tha",
+      "pageNumber": 12,
+      "text": "Auron Mein Kahan Dum Tha\nDirected by Neeraj Pandey, Auron Mein Kahan Dum Tha is a romance and drama film that was released on 2 August 2024. The film stars Ajay Devgn, Tabu, Jimmy Sheirgill, Shantanu Maheshwari and Saiee Manjrekar. It was produced by Friday Filmworks, Panorama Studios and NH Studioz. A man released after more than two decades in prison meets the woman he loved in his youth. The main themes are love and crime."
+    },
+    {
+      "movieId": "m066",
+      "title": "Ulajh",
+      "pageNumber": 12,
+      "text": "Ulajh\nUlajh was released on 2 August 2024. It is a spy and thriller film directed by Sudhanshu Saria. The film stars Janhvi Kapoor, Gulshan Devaiah, Rajesh Tailang, Meiyang Chang and Roshan Mathew. It was produced by Junglee Pictures. A young diplomat posted to London is blackmailed and caught in a conspiracy. The story deals with espionage and deception."
+    },
+    {
+      "movieId": "m067",
+      "title": "Khel Khel Mein",
+      "pageNumber": 12,
+      "text": "Khel Khel Mein\nKhel Khel Mein is a comedy and drama film directed by Mudassar Aziz. It was released on 15 August 2024. It was produced by T-Series Films, Wakaoo Films and White World Production. The main cast includes Akshay Kumar, Taapsee Pannu, Fardeen Khan, Vaani Kapoor, Ammy Virk, Pragya Jaiswal and Aditya Seal. A group of friends agree to share every message and call they receive during one evening. The main themes are friendship, marriage and deception."
+    },
+    {
+      "movieId": "m068",
+      "title": "Stree 2",
+      "pageNumber": 12,
+      "text": "Stree 2\nDirected by Amar Kaushik, Stree 2 is a horror and comedy film that was released on 15 August 2024. The film is a sequel to Stree (2018). It was produced by Maddock Films and Jio Studios. The main cast includes Shraddha Kapoor, Rajkummar Rao, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee. A headless spirit called Sarkata begins abducting women from the town of Chanderi. The story deals with the supernatural and friendship."
+    },
+    {
+      "movieId": "m069",
+      "title": "Vedaa",
+      "pageNumber": 12,
+      "text": "Vedaa\nVedaa was released on 15 August 2024. It is an action and drama film directed by Nikkhil Advani. It was produced by Zee Studios, Emmay Entertainment and JA Entertainment. The main cast includes John Abraham, Sharvari, Abhishek Banerjee and Ashish Vidyarthi. A former army officer trains a young Dalit woman who stands up to caste violence. The main themes are justice and social change."
+    },
+    {
+      "movieId": "m070",
+      "title": "The Buckingham Murders",
+      "pageNumber": 13,
+      "text": "The Buckingham Murders\nThe Buckingham Murders is a mystery and crime film directed by Hansal Mehta. It was released on 13 September 2024. Kareena Kapoor Khan, Ash Tandon, Ranveer Brar and Keith Allen play the main roles. The film was produced by Balaji Motion Pictures and Mahana Films. A detective in England who is mourning her own child investigates the case of a missing boy. The story deals with grief and crime."
+    },
+    {
+      "movieId": "m071",
+      "title": "Jigra",
+      "pageNumber": 13,
+      "text": "Jigra\nDirected by Vasan Bala, Jigra is an action and thriller film that was released on 11 October 2024. Alia Bhatt and Vedang Raina play the main roles. The film was produced by Viacom18 Studios, Dharma Productions and Eternal Sunshine Productions. A woman plans a jailbreak to save her younger brother from execution in a foreign country. The main themes are family and survival."
+    },
+    {
+      "movieId": "m072",
+      "title": "Vicky Vidya Ka Woh Wala Video",
+      "pageNumber": 13,
+      "text": "Vicky Vidya Ka Woh Wala Video\nVicky Vidya Ka Woh Wala Video was released on 11 October 2024. It is a comedy and drama film directed by Raaj Shaandilyaa. Rajkummar Rao and Triptii Dimri play the main roles. The film was produced by T-Series Films, Balaji Motion Pictures, Wakaoo Films, Kathavachak Films and Thinkink Picturez. A newly married couple in the 1990s search for a private video CD that has been stolen from their home. The story deals with marriage."
+    },
+    {
+      "movieId": "m073",
+      "title": "Bhool Bhulaiyaa 3",
+      "pageNumber": 13,
+      "text": "Bhool Bhulaiyaa 3\nBhool Bhulaiyaa 3 is a horror and comedy film directed by Anees Bazmee. It was released on 1 November 2024. The film is a sequel to Bhool Bhulaiyaa 2 (2022). The film stars Kartik Aaryan, Vidya Balan, Madhuri Dixit and Triptii Dimri. It was produced by T-Series Films and Cine1 Studios. Fake exorcist Rooh Baba is taken to a haunted palace in Bengal where two women both seem to be the ghost Manjulika. The main themes are the supernatural and deception."
+    },
+    {
+      "movieId": "m074",
+      "title": "Singham Again",
+      "pageNumber": 13,
+      "text": "Singham Again\nDirected by Rohit Shetty, Singham Again is an action film that was released on 1 November 2024. The film is a sequel to Singham Returns (2014). The film stars Ajay Devgn, Kareena Kapoor Khan, Akshay Kumar, Ranveer Singh, Deepika Padukone, Tiger Shroff, Arjun Kapoor and Jackie Shroff. It was produced by Jio Studios, Reliance Entertainment, Cinergy, Devgn Films and Rohit Shetty Picturez. Police officer Bajirao Singham sets out to rescue his kidnapped wife with the help of fellow officers. The story deals with justice and family."
+    },
+    {
+      "movieId": "m075",
+      "title": "I Want to Talk",
+      "pageNumber": 14,
+      "text": "I Want to Talk\nI Want to Talk was released on 22 November 2024. It is a drama film directed by Shoojit Sircar. The film stars Abhishek Bachchan, Ahilya Bamroo and Johnny Lever. It was produced by Rising Sun Films and Kino Works. A marketing professional in the United States lives with cancer while repairing his bond with his daughter. The main themes are survival and family."
+    },
+    {
+      "movieId": "m076",
+      "title": "Baby John",
+      "pageNumber": 14,
+      "text": "Baby John\nBaby John is an action film directed by Kalees. It was released on 25 December 2024. It was produced by Jio Studios, Cine1 Studios and A for Apple Productions. The main cast includes Varun Dhawan, Keerthy Suresh, Wamiqa Gabbi, Jackie Shroff and Sanya Malhotra. A former police officer who faked his death lives quietly with his daughter until his past returns. The story deals with revenge and family."
+    },
+    {
+      "movieId": "m077",
+      "title": "Pathaan",
+      "pageNumber": 14,
+      "text": "Pathaan\nDirected by Siddharth Anand, Pathaan is a spy and action film that was released on 25 January 2023. It was produced by Yash Raj Films. The main cast includes Shah Rukh Khan, Deepika Padukone and John Abraham. An exiled Indian agent returns to stop a former agent from releasing a deadly virus. The main themes are espionage and patriotism."
+    },
+    {
+      "movieId": "m078",
+      "title": "Shehzada",
+      "pageNumber": 14,
+      "text": "Shehzada\nShehzada was released on 17 February 2023. It is an action and comedy film directed by Rohit Dhawan. It was produced by T-Series Films, Allu Entertainment, Haarika & Hassine Creations, Ramara Films and Brat Films. The main cast includes Kartik Aaryan, Kriti Sanon, Paresh Rawal and Manisha Koirala. A young man discovers that he was swapped at birth and really belongs to a wealthy family. The story deals with family and identity."
+    },
+    {
+      "movieId": "m079",
+      "title": "Selfiee",
+      "pageNumber": 14,
+      "text": "Selfiee\nSelfiee is a comedy and drama film directed by Raj Mehta. It was released on 24 February 2023. Akshay Kumar, Emraan Hashmi, Diana Penty and Nushrratt Bharuccha play the main roles. The film was produced by Star Studios, Dharma Productions, Prithviraj Productions, Magic Frames and Cape of Good Films. A film star needs a driving licence, and a clash with an inspector who is his fan turns into a public feud. The main theme is ambition."
+    },
+    {
+      "movieId": "m080",
+      "title": "Tu Jhoothi Main Makkaar",
+      "pageNumber": 14,
+      "text": "Tu Jhoothi Main Makkaar\nDirected by Luv Ranjan, Tu Jhoothi Main Makkaar is a romance and comedy film that was released on 8 March 2023. Ranbir Kapoor and Shraddha Kapoor play the main roles. The film was produced by T-Series Films and Luv Films. A man who helps couples break up for money is unknowingly hired by his own girlfriend. The story deals with love, family and deception."
+    },
+    {
+      "movieId": "m081",
+      "title": "Mrs. Chatterjee vs Norway",
+      "pageNumber": 15,
+      "text": "Mrs. Chatterjee vs Norway\nMrs. Chatterjee vs Norway was released on 17 March 2023. It is a legal and drama film directed by Ashima Chibber. Rani Mukerji plays the lead role. The film was produced by Zee Studios and Emmay Entertainment. An Indian mother living in Norway fights the state to regain custody of her children. The main themes are family and justice."
+    },
+    {
+      "movieId": "m082",
+      "title": "Zwigato",
+      "pageNumber": 15,
+      "text": "Zwigato\nZwigato is a drama film directed by Nandita Das. It was released on 17 March 2023. The film stars Kapil Sharma and Shahana Goswami. It was produced by Applause Entertainment and Nandita Das Initiatives. A factory manager who has lost his job works as a food delivery rider in Bhubaneswar. The story deals with survival and family."
+    },
+    {
+      "movieId": "m083",
+      "title": "Bheed",
+      "pageNumber": 15,
+      "text": "Bheed\nDirected by Anubhav Sinha, Bheed is a drama film that was released on 24 March 2023. The film stars Rajkummar Rao, Bhumi Pednekar, Dia Mirza, Ashutosh Rana and Pankaj Kapur. It was produced by Reliance Entertainment and Benaras Media Works. A police officer controls a state border checkpoint where migrant workers are stranded during the 2020 lockdown. The main themes are survival and social change."
+    },
+    {
+      "movieId": "m084",
+      "title": "Bholaa",
+      "pageNumber": 15,
+      "text": "Bholaa\nBholaa was released on 30 March 2023. It is an action and thriller film directed by Ajay Devgn. The film stars Ajay Devgn and Tabu. It was produced by T-Series Films, Reliance Entertainment, Dream Warrior Pictures and Devgn Films. A released prisoner on his way to meet his daughter helps a police officer through a night of gang attacks. The story deals with family, crime and survival."
+    },
+    {
+      "movieId": "m085",
+      "title": "Kisi Ka Bhai Kisi Ki Jaan",
+      "pageNumber": 15,
+      "text": "Kisi Ka Bhai Kisi Ki Jaan\nKisi Ka Bhai Kisi Ki Jaan is an action and comedy film directed by Farhad Samji. It was released on 21 April 2023. It was produced by Zee Studios and Salman Khan Films. The main cast includes Salman Khan, Pooja Hegde, Venkatesh, Shehnaaz Gill and Jagapathi Babu. A man who has stayed single for the sake of his brothers falls in love and must protect her family from enemies. The main themes are family and love."
+    },
+    {
+      "movieId": "m086",
+      "title": "Zara Hatke Zara Bachke",
+      "pageNumber": 15,
+      "text": "Zara Hatke Zara Bachke\nDirected by Laxman Utekar, Zara Hatke Zara Bachke is a romance and comedy film that was released on 2 June 2023. It was produced by Jio Studios and Maddock Films. The main cast includes Vicky Kaushal and Sara Ali Khan. A married couple in Indore stage a divorce so they can qualify for a government housing scheme. The story deals with marriage and deception."
+    },
+    {
+      "movieId": "m087",
+      "title": "Satyaprem Ki Katha",
+      "pageNumber": 16,
+      "text": "Satyaprem Ki Katha\nSatyaprem Ki Katha was released on 29 June 2023. It is a romance and drama film directed by Sameer Vidwans. It was produced by Namah Pictures and Nadiadwala Grandson Entertainment. The main cast includes Kartik Aaryan, Kiara Advani, Gajraj Rao and Supriya Pathak. A man in Ahmedabad marries the woman he loves and slowly learns about the trauma she carries. The main themes are marriage, love and social change."
+    },
+    {
+      "movieId": "m088",
+      "title": "Rocky Aur Rani Kii Prem Kahaani",
+      "pageNumber": 16,
+      "text": "Rocky Aur Rani Kii Prem Kahaani\nRocky Aur Rani Kii Prem Kahaani is a romance and comedy film directed by Karan Johar. It was released on 28 July 2023. Ranveer Singh, Alia Bhatt, Jaya Bachchan, Dharmendra, Shabana Azmi, Tota Roy Chowdhury and Churni Ganguly play the main roles. The film was produced by Viacom18 Studios and Dharma Productions. A couple from very different backgrounds swap homes and live with each other's families before they marry. The story deals with love and family."
+    },
+    {
+      "movieId": "m089",
+      "title": "Gadar 2",
+      "pageNumber": 16,
+      "text": "Gadar 2\nDirected by Anil Sharma, Gadar 2 is an action and drama film that was released on 11 August 2023. The film is a sequel to Gadar: Ek Prem Katha (2001). Sunny Deol, Ameesha Patel and Utkarsh Sharma play the main roles. The film was produced by Zee Studios, Anil Sharma Productions and MM Movies. Tara Singh crosses into Pakistan in 1971 to bring back his son. The main themes are family and patriotism."
+    },
+    {
+      "movieId": "m090",
+      "title": "OMG 2",
+      "pageNumber": 16,
+      "text": "OMG 2\nOMG 2 was released on 11 August 2023. It is a comedy and legal film directed by Amit Rai. The film is a spiritual sequel to OMG: Oh My God! (2012). Akshay Kumar, Pankaj Tripathi, Yami Gautam and Arun Govil play the main roles. The film was produced by Viacom18 Studios, Cape of Good Films and Wakaoo Films. A devoted father goes to court to demand proper sex education after his son is expelled from school. The story deals with family and social change."
+    },
+    {
+      "movieId": "m091",
+      "title": "Ghoomer",
+      "pageNumber": 16,
+      "text": "Ghoomer\nGhoomer is a sports and drama film directed by R. Balki. It was released on 18 August 2023. The film stars Abhishek Bachchan, Saiyami Kher, Shabana Azmi and Angad Bedi. It was produced by Hope Productions and Saraswati Entertainment. A talented batter loses her right hand and is trained by a bitter former cricketer to return as a bowler. The main themes are sports and ambition."
+    },
+    {
+      "movieId": "m092",
+      "title": "Dream Girl 2",
+      "pageNumber": 17,
+      "text": "Dream Girl 2\nDirected by Raaj Shaandilyaa, Dream Girl 2 is a comedy film that was released on 25 August 2023. The film is a spiritual sequel to Dream Girl (2019). The film stars Ayushmann Khurrana, Ananya Panday, Annu Kapoor, Paresh Rawal, Vijay Raaz, Rajpal Yadav, Manjot Singh and Abhishek Banerjee. It was produced by Balaji Motion Pictures. A man short of money disguises himself as a woman named Pooja, and the lie grows out of control. The story deals with deception and love."
+    },
+    {
+      "movieId": "m093",
+      "title": "Jawan",
+      "pageNumber": 17,
+      "text": "Jawan\nJawan was released on 7 September 2023. It is an action and thriller film directed by Atlee. The film stars Shah Rukh Khan, Nayanthara, Vijay Sethupathi, Priyamani, Sanya Malhotra and Deepika Padukone. It was produced by Red Chillies Entertainment. A prison warden leads a team of women inmates in crimes that expose corruption in the system. The main themes are revenge, corruption and justice."
+    },
+    {
+      "movieId": "m094",
+      "title": "The Great Indian Family",
+      "pageNumber": 17,
+      "text": "The Great Indian Family\nThe Great Indian Family is a comedy and drama film directed by Vijay Krishna Acharya. It was released on 22 September 2023. It was produced by Yash Raj Films. The main cast includes Vicky Kaushal and Manushi Chhillar. A devotional singer from a Hindu priest's family finds out that he was born to Muslim parents. The story deals with identity and family."
+    },
+    {
+      "movieId": "m095",
+      "title": "Fukrey 3",
+      "pageNumber": 17,
+      "text": "Fukrey 3\nDirected by Mrighdeep Singh Lamba, Fukrey 3 is a comedy film that was released on 28 September 2023. The film is a sequel to Fukrey Returns (2017). It was produced by Reliance Entertainment and Excel Entertainment. The main cast includes Pulkit Samrat, Varun Sharma, Pankaj Tripathi, Richa Chadha and Manjot Singh. A group of friends enter an election against the gangster Bholi Punjaban. The main themes are friendship and corruption."
+    },
+    {
+      "movieId": "m096",
+      "title": "Mission Raniganj",
+      "pageNumber": 17,
+      "text": "Mission Raniganj\nMission Raniganj was released on 6 October 2023. It is a biographical and drama film directed by Tinu Suresh Desai. It was produced by Pooja Entertainment and Ajay Kapoor Productions. The main cast includes Akshay Kumar and Parineeti Chopra. Mining engineer Jaswant Singh Gill leads the rescue of workers trapped in a flooded coal mine in 1989. The story deals with survival."
+    },
+    {
+      "movieId": "m097",
+      "title": "12th Fail",
+      "pageNumber": 17,
+      "text": "12th Fail\n12th Fail is a biographical and drama film directed by Vidhu Vinod Chopra. It was released on 27 October 2023. Vikrant Massey, Medha Shankr, Priyanshu Chatterjee and Harish Khanna play the main roles. The film was produced by Zee Studios and Vinod Chopra Films. Manoj Kumar Sharma overcomes extreme poverty to become an Indian Police Service officer. The main themes are ambition and social change."
+    },
+    {
+      "movieId": "m098",
+      "title": "Tejas",
+      "pageNumber": 18,
+      "text": "Tejas\nDirected by Sarvesh Mewara, Tejas is an action film that was released on 27 October 2023. Kangana Ranaut plays the lead role. The film was produced by RSVP Movies. A woman fighter pilot in the Indian Air Force goes on a mission to rescue a captured Indian spy. The story deals with patriotism."
+    },
+    {
+      "movieId": "m099",
+      "title": "Tiger 3",
+      "pageNumber": 18,
+      "text": "Tiger 3\nTiger 3 was released on 12 November 2023. It is a spy and action film directed by Maneesh Sharma. The film is a sequel to Tiger Zinda Hai (2017). Salman Khan, Katrina Kaif and Emraan Hashmi play the main roles. The film was produced by Yash Raj Films. Agents Tiger and Zoya are blackmailed by a former Pakistani officer who wants to seize power. The main themes are espionage, family and revenge."
+    },
+    {
+      "movieId": "m100",
+      "title": "Animal",
+      "pageNumber": 18,
+      "text": "Animal\nAnimal is an action and drama film directed by Sandeep Reddy Vanga. It was released on 1 December 2023. The film stars Ranbir Kapoor, Anil Kapoor, Bobby Deol, Rashmika Mandanna and Triptii Dimri. It was produced by T-Series Films, Bhadrakali Pictures and Cine1 Studios. An industrialist's son turns violent in his search for those who tried to kill his father. The story deals with family and revenge."
+    },
+    {
+      "movieId": "m101",
+      "title": "Sam Bahadur",
+      "pageNumber": 18,
+      "text": "Sam Bahadur\nDirected by Meghna Gulzar, Sam Bahadur is a biographical and war film that was released on 1 December 2023. The film stars Vicky Kaushal, Sanya Malhotra and Fatima Sana Shaikh. It was produced by RSVP Movies. The film traces the career of Sam Manekshaw, who became India's first field marshal. The main themes are patriotism, war and history."
+    },
+    {
+      "movieId": "m102",
+      "title": "Dunki",
+      "pageNumber": 18,
+      "text": "Dunki\nDunki was released on 21 December 2023. It is a comedy and drama film directed by Rajkumar Hirani. The film stars Shah Rukh Khan, Taapsee Pannu, Vicky Kaushal, Boman Irani, Vikram Kochhar and Anil Grover. It was produced by Jio Studios, Red Chillies Entertainment and Rajkumar Hirani Films. A group of friends from Punjab take an illegal route to reach England. The story deals with friendship and survival."
+    },
+    {
+      "movieId": "m103",
+      "title": "Badhaai Do",
+      "pageNumber": 18,
+      "text": "Badhaai Do\nBadhaai Do is a comedy and drama film directed by Harshavardhan Kulkarni. It was released on 11 February 2022. The film is a spiritual sequel to Badhaai Ho (2018). It was produced by Junglee Pictures. The main cast includes Rajkummar Rao and Bhumi Pednekar. A gay policeman and a lesbian teacher marry each other to satisfy their families. The main themes are marriage, identity and social change."
+    },
+    {
+      "movieId": "m104",
+      "title": "Gangubai Kathiawadi",
+      "pageNumber": 19,
+      "text": "Gangubai Kathiawadi\nDirected by Sanjay Leela Bhansali, Gangubai Kathiawadi is a biographical and crime film that was released on 25 February 2022. It was produced by Pen Studios and Bhansali Productions. The main cast includes Alia Bhatt, Ajay Devgn, Shantanu Maheshwari, Vijay Raaz, Seema Pahwa and Varun Kapoor. A young woman sold into a brothel in Kamathipura rises to lead and defend the women who work there. The story deals with social change and ambition."
+    },
+    {
+      "movieId": "m105",
+      "title": "Jhund",
+      "pageNumber": 19,
+      "text": "Jhund\nJhund was released on 4 March 2022. It is a sports and drama film directed by Nagraj Manjule. It was produced by T-Series Films, Tandav Film Entertainment, Cloud 9 Pictures and Aatpaat Films. The main cast includes Amitabh Bachchan, Akash Thosar and Rinku Rajguru. A retired sports teacher forms a football team with children from a slum. The main themes are sports and social change."
+    },
+    {
+      "movieId": "m106",
+      "title": "Bachchhan Paandey",
+      "pageNumber": 19,
+      "text": "Bachchhan Paandey\nBachchhan Paandey is an action and comedy film directed by Farhad Samji. It was released on 18 March 2022. Akshay Kumar, Kriti Sanon, Jacqueline Fernandez and Arshad Warsi play the main roles. The film was produced by Nadiadwala Grandson Entertainment. An aspiring director secretly studies a dangerous gangster for her first film. The story deals with crime and ambition."
+    },
+    {
+      "movieId": "m107",
+      "title": "Attack: Part 1",
+      "pageNumber": 19,
+      "text": "Attack: Part 1\nDirected by Lakshya Raj Anand, Attack: Part 1 is an action and science fiction film that was released on 1 April 2022. John Abraham, Jacqueline Fernandez and Rakul Preet Singh play the main roles. The film was produced by Pen Studios, JA Entertainment and Ajay Kapoor Productions. A paralysed soldier receives an artificial intelligence chip and fights terrorists who have seized the Parliament. The main theme is patriotism."
+    },
+    {
+      "movieId": "m108",
+      "title": "Jersey",
+      "pageNumber": 19,
+      "text": "Jersey\nJersey was released on 22 April 2022. It is a sports and drama film directed by Gowtam Tinnanuri. Shahid Kapoor, Mrunal Thakur and Pankaj Kapur play the main roles. The film was produced by Allu Entertainment, Dil Raju Production, Sithara Entertainments and Brat Films. A former cricketer returns to the game in his thirties for the sake of his son. The story deals with sports and family."
+    },
+    {
+      "movieId": "m109",
+      "title": "Heropanti 2",
+      "pageNumber": 19,
+      "text": "Heropanti 2\nHeropanti 2 is an action and romance film directed by Ahmed Khan. It was released on 29 April 2022. The film is a spiritual sequel to Heropanti (2014). The film stars Tiger Shroff, Nawazuddin Siddiqui and Tara Sutaria. It was produced by Nadiadwala Grandson Entertainment. A skilled hacker confronts a magician who runs a worldwide cybercrime operation. The main themes are crime and love."
+    },
+    {
+      "movieId": "m110",
+      "title": "Runway 34",
+      "pageNumber": 20,
+      "text": "Runway 34\nDirected by Ajay Devgn, Runway 34 is a thriller and drama film that was released on 29 April 2022. The film stars Ajay Devgn, Amitabh Bachchan, Rakul Preet Singh and Boman Irani. It was produced by Bombay Stencil, Good Karma Films, White Falcon Films and Devgn Films. A pilot who makes a dangerous landing in bad weather faces an official inquiry. The story deals with survival and justice."
+    },
+    {
+      "movieId": "m111",
+      "title": "Jayeshbhai Jordaar",
+      "pageNumber": 20,
+      "text": "Jayeshbhai Jordaar\nJayeshbhai Jordaar was released on 13 May 2022. It is a comedy and drama film directed by Divyang Thakkar. The film stars Ranveer Singh, Shalini Pandey, Boman Irani and Ratna Pathak Shah. It was produced by Yash Raj Films. A village head's son runs away with his pregnant wife to protect their unborn daughter. The main themes are family and social change."
+    },
+    {
+      "movieId": "m112",
+      "title": "Bhool Bhulaiyaa 2",
+      "pageNumber": 20,
+      "text": "Bhool Bhulaiyaa 2\nBhool Bhulaiyaa 2 is a horror and comedy film directed by Anees Bazmee. It was released on 20 May 2022. The film is a spiritual sequel to Bhool Bhulaiyaa (2007). It was produced by T-Series Films and Cine1 Studios. The main cast includes Kartik Aaryan, Tabu and Kiara Advani. A young man pretends to be a psychic in a mansion where the spirit of Manjulika is locked away. The story deals with the supernatural and deception."
+    },
+    {
+      "movieId": "m113",
+      "title": "Anek",
+      "pageNumber": 20,
+      "text": "Anek\nDirected by Anubhav Sinha, Anek is an action and thriller film that was released on 27 May 2022. It was produced by T-Series Films and Benaras Media Works. The lead actor is Ayushmann Khurrana. An undercover agent is sent to north-east India to help bring about a peace agreement. The main themes are espionage and identity."
+    },
+    {
+      "movieId": "m114",
+      "title": "Samrat Prithviraj",
+      "pageNumber": 20,
+      "text": "Samrat Prithviraj\nSamrat Prithviraj was released on 3 June 2022. It is a historical and action film directed by Chandraprakash Dwivedi. It was produced by Yash Raj Films. The main cast includes Akshay Kumar, Sanjay Dutt, Sonu Sood and Manushi Chhillar. King Prithviraj Chauhan fights the invader Muhammad of Ghor. The story deals with history and war."
+    },
+    {
+      "movieId": "m115",
+      "title": "Jugjugg Jeeyo",
+      "pageNumber": 20,
+      "text": "Jugjugg Jeeyo\nJugjugg Jeeyo is a comedy and drama film directed by Raj Mehta. It was released on 24 June 2022. Varun Dhawan, Kiara Advani, Anil Kapoor, Neetu Kapoor, Prajakta Koli and Maniesh Paul play the main roles. The film was produced by Viacom18 Studios and Dharma Productions. A man planning a divorce discovers that his father also wants to leave his marriage. The main themes are marriage and family."
+    },
+    {
+      "movieId": "m116",
+      "title": "Shabaash Mithu",
+      "pageNumber": 21,
+      "text": "Shabaash Mithu\nDirected by Srijit Mukherji, Shabaash Mithu is a sports and biographical film that was released on 15 July 2022. Taapsee Pannu plays the lead role. The film was produced by Viacom18 Studios and Colosceum Media. The film follows the life and career of the Indian cricketer Mithali Raj. The story deals with sports and ambition."
+    },
+    {
+      "movieId": "m117",
+      "title": "Shamshera",
+      "pageNumber": 21,
+      "text": "Shamshera\nShamshera was released on 22 July 2022. It is an action and historical film directed by Karan Malhotra. Ranbir Kapoor, Sanjay Dutt and Vaani Kapoor play the main roles. The film was produced by Yash Raj Films. In British India, the son of a betrayed tribal leader rises to free his people from prison. The main themes are revenge and history."
+    },
+    {
+      "movieId": "m118",
+      "title": "Ek Villain Returns",
+      "pageNumber": 21,
+      "text": "Ek Villain Returns\nEk Villain Returns is an action and thriller film directed by Mohit Suri. It was released on 29 July 2022. The film is a spiritual sequel to Ek Villain (2014). The film stars John Abraham, Arjun Kapoor, Disha Patani and Tara Sutaria. It was produced by T-Series Films and Balaji Motion Pictures. A masked killer targets women, and suspicion falls on two men with troubled love lives. The story deals with crime, love and obsession."
+    },
+    {
+      "movieId": "m119",
+      "title": "Laal Singh Chaddha",
+      "pageNumber": 21,
+      "text": "Laal Singh Chaddha\nDirected by Advait Chandan, Laal Singh Chaddha is a drama and comedy film that was released on 11 August 2022. The film stars Aamir Khan, Kareena Kapoor Khan, Naga Chaitanya and Mona Singh. It was produced by Paramount Pictures, Viacom18 Studios and Aamir Khan Productions. A kind and simple man tells his life story, which passes through many major events in modern Indian history. The main themes are love, history and friendship."
+    },
+    {
+      "movieId": "m120",
+      "title": "Raksha Bandhan",
+      "pageNumber": 21,
+      "text": "Raksha Bandhan\nRaksha Bandhan was released on 11 August 2022. It is a drama and comedy film directed by Aanand L. Rai. The film stars Akshay Kumar and Bhumi Pednekar. It was produced by Zee Studios, Colour Yellow Productions and Cape of Good Films. A shopkeeper in Delhi delays his own marriage until he can get his four sisters married. The story deals with family, marriage and social change."
+    },
+    {
+      "movieId": "m121",
+      "title": "Dobaaraa",
+      "pageNumber": 21,
+      "text": "Dobaaraa\nDobaaraa is a mystery and science fiction film directed by Anurag Kashyap. It was released on 19 August 2022. It was produced by Balaji Motion Pictures, Cult Movies, The Vermilion World and Athena ENM. The main cast includes Taapsee Pannu and Pavail Gulati. During a storm, a woman uses an old television set to contact a boy from the past and changes her own present. The main themes are crime and family."
+    },
+    {
+      "movieId": "m122",
+      "title": "Brahmastra: Part One - Shiva",
+      "pageNumber": 22,
+      "text": "Brahmastra: Part One - Shiva\nDirected by Ayan Mukerji, Brahmastra: Part One - Shiva is a fantasy and action film that was released on 9 September 2022. It was produced by Star Studios, Dharma Productions, Prime Focus and Magic Wand Films. The main cast includes Ranbir Kapoor, Alia Bhatt, Amitabh Bachchan, Mouni Roy and Nagarjuna. A young man with a mysterious link to fire learns about a secret society that guards ancient weapons. The story deals with the supernatural, identity and love."
+    },
+    {
+      "movieId": "m123",
+      "title": "Chup: Revenge of the Artist",
+      "pageNumber": 22,
+      "text": "Chup: Revenge of the Artist\nChup: Revenge of the Artist was released on 23 September 2022. It is a crime and thriller film directed by R. Balki. It was produced by Pen Studios and Hope Productions. The main cast includes Sunny Deol, Dulquer Salmaan, Pooja Bhatt and Shreya Dhanwanthary. A police officer in Mumbai hunts a serial killer who targets film critics. The main themes are crime and revenge."
+    },
+    {
+      "movieId": "m124",
+      "title": "Vikram Vedha",
+      "pageNumber": 22,
+      "text": "Vikram Vedha\nVikram Vedha is an action and crime film directed by Pushkar-Gayathri. It was released on 30 September 2022. Hrithik Roshan, Saif Ali Khan and Radhika Apte play the main roles. The film was produced by T-Series Films, Reliance Entertainment, YNOT Studios and Friday Filmworks. A gangster surrenders and tells a police officer stories that shake his idea of right and wrong. The story deals with crime and justice."
+    },
+    {
+      "movieId": "m125",
+      "title": "Goodbye",
+      "pageNumber": 22,
+      "text": "Goodbye\nDirected by Vikas Bahl, Goodbye is a comedy and drama film that was released on 7 October 2022. Amitabh Bachchan, Rashmika Mandanna and Neena Gupta play the main roles. The film was produced by Balaji Motion Pictures, Good Co. and Saraswati Entertainment. A scattered family comes together for the mother's funeral and argues over the rituals. The main themes are family and grief."
+    },
+    {
+      "movieId": "m126",
+      "title": "Doctor G",
+      "pageNumber": 22,
+      "text": "Doctor G\nDoctor G was released on 14 October 2022. It is a comedy and drama film directed by Anubhuti Kashyap. Ayushmann Khurrana, Rakul Preet Singh and Shefali Shah play the main roles. The film was produced by Junglee Pictures. A male medical student who wanted orthopaedics has to study gynaecology in a class full of women. The story deals with identity and social change."
+    },
+    {
+      "movieId": "m127",
+      "title": "Thank God",
+      "pageNumber": 22,
+      "text": "Thank God\nThank God is a fantasy and comedy film directed by Indra Kumar. It was released on 25 October 2022. The film stars Ajay Devgn, Sidharth Malhotra and Rakul Preet Singh. It was produced by T-Series Films, Maruti International, Soham Rockstar Entertainment and Sri Adhikari Brothers. After an accident, a selfish estate agent must play a game that will decide his fate in the afterlife. The main themes are the supernatural and family."
+    },
+    {
+      "movieId": "m128",
+      "title": "Phone Bhoot",
+      "pageNumber": 23,
+      "text": "Phone Bhoot\nDirected by Gurmmeet Singh, Phone Bhoot is a horror and comedy film that was released on 4 November 2022. The film stars Katrina Kaif, Ishaan Khatter and Siddhant Chaturvedi. It was produced by Excel Entertainment. Two friends who love horror start a ghost-catching business with the help of a friendly ghost. The story deals with the supernatural and friendship."
+    },
+    {
+      "movieId": "m129",
+      "title": "Uunchai",
+      "pageNumber": 23,
+      "text": "Uunchai\nUunchai was released on 11 November 2022. It is an adventure and drama film directed by Sooraj Barjatya. The film stars Amitabh Bachchan, Anupam Kher, Boman Irani, Danny Denzongpa, Parineeti Chopra, Neena Gupta and Sarika. It was produced by Rajshri Productions, Mahaveer Jain Films and Boundless Media. Three elderly friends trek to Everest Base Camp to honour the wish of a friend who has died. The main themes are friendship and grief."
+    },
+    {
+      "movieId": "m130",
+      "title": "Drishyam 2",
+      "pageNumber": 23,
+      "text": "Drishyam 2\nDrishyam 2 is a crime and thriller film directed by Abhishek Pathak. It was released on 18 November 2022. The film is a sequel to Drishyam (2015). It was produced by T-Series Films, Viacom18 Studios and Panorama Studios. The main cast includes Ajay Devgn, Tabu, Akshaye Khanna and Shriya Saran. Seven years after a boy's disappearance, the police reopen the case against Vijay Salgaonkar and his family. The story deals with family, deception and crime."
+    },
+    {
+      "movieId": "m131",
+      "title": "Bhediya",
+      "pageNumber": 23,
+      "text": "Bhediya\nDirected by Amar Kaushik, Bhediya is a horror and comedy film that was released on 25 November 2022. It was produced by Maddock Films and Jio Studios. The main cast includes Varun Dhawan and Kriti Sanon. A road contractor in Arunachal Pradesh is bitten by a wolf and starts to turn into one. The main themes are the supernatural and friendship."
+    },
+    {
+      "movieId": "m132",
+      "title": "An Action Hero",
+      "pageNumber": 23,
+      "text": "An Action Hero\nAn Action Hero was released on 2 December 2022. It is an action and comedy film directed by Anirudh Iyer. It was produced by T-Series Films and Colour Yellow Productions. The main cast includes Ayushmann Khurrana and Jaideep Ahlawat. A film star flees to England after an accidental death, and the dead man's brother follows him. The story deals with revenge and survival."
+    },
+    {
+      "movieId": "m133",
+      "title": "Cirkus",
+      "pageNumber": 23,
+      "text": "Cirkus\nCirkus is a comedy film directed by Rohit Shetty. It was released on 23 December 2022. Ranveer Singh, Pooja Hegde, Jacqueline Fernandez and Varun Sharma play the main roles. The film was produced by T-Series Films, Reliance Entertainment and Rohit Shetty Picturez. Two pairs of identical twins separated at birth cause confusion when they end up in the same town. The main themes are identity and family."
+    },
+    {
+      "movieId": "m134",
+      "title": "Uri: The Surgical Strike",
+      "pageNumber": 24,
+      "text": "Uri: The Surgical Strike\nDirected by Aditya Dhar, Uri: The Surgical Strike is an action and war film that was released on 11 January 2019. Vicky Kaushal, Mohit Raina, Paresh Rawal and Yami Gautam play the main roles. The film was produced by RSVP Movies and B62 Studios. An army officer leads the Indian military response to the 2016 attack on the base at Uri. The story deals with patriotism and war."
+    },
+    {
+      "movieId": "m135",
+      "title": "Gully Boy",
+      "pageNumber": 24,
+      "text": "Gully Boy\nGully Boy was released on 14 February 2019. It is a musical and drama film directed by Zoya Akhtar. Ranveer Singh and Alia Bhatt play the main roles. The film was produced by Excel Entertainment and Tiger Baby Films. A young man from Dharavi in Mumbai tries to become a rapper. The main themes are ambition and love."
+    },
+    {
+      "movieId": "m136",
+      "title": "Luka Chuppi",
+      "pageNumber": 24,
+      "text": "Luka Chuppi\nLuka Chuppi is a romance and comedy film directed by Laxman Utekar. It was released on 1 March 2019. The film stars Kartik Aaryan, Kriti Sanon, Aparshakti Khurana, Pankaj Tripathi and Vinay Pathak. It was produced by Maddock Films and Jio Studios. A couple who secretly live together are mistaken for a married pair by their families. The story deals with love, marriage and deception."
+    },
+    {
+      "movieId": "m137",
+      "title": "Badla",
+      "pageNumber": 24,
+      "text": "Badla\nDirected by Sujoy Ghosh, Badla is a mystery and thriller film that was released on 8 March 2019. The film stars Amitabh Bachchan and Taapsee Pannu. It was produced by Red Chillies Entertainment, Azure Entertainment and Ael One. A businesswoman accused of murdering her lover meets a lawyer to prepare her defence. The main themes are revenge, crime and deception."
+    },
+    {
+      "movieId": "m138",
+      "title": "Kesari",
+      "pageNumber": 24,
+      "text": "Kesari\nKesari was released on 21 March 2019. It is a historical and war film directed by Anurag Singh. The film stars Akshay Kumar, Parineeti Chopra, Mir Sarwar and Ashwath Bhatt. It was produced by Zee Studios, Dharma Productions, Cape of Good Films and Azure Entertainment. In the 1897 Battle of Saragarhi, 21 Sikh soldiers defend their post against thousands of attackers. The story deals with war, history and patriotism."
+    },
+    {
+      "movieId": "m139",
+      "title": "De De Pyaar De",
+      "pageNumber": 24,
+      "text": "De De Pyaar De\nDe De Pyaar De is a romance and comedy film directed by Akiv Ali. It was released on 17 May 2019. It was produced by T-Series Films and Luv Films. The main cast includes Ajay Devgn, Tabu, Rakul Preet Singh and Jimmy Sheirgill. A 50-year-old man takes his 26-year-old girlfriend home to meet his former wife and children. The main themes are love and family."
+    },
+    {
+      "movieId": "m140",
+      "title": "Bharat",
+      "pageNumber": 25,
+      "text": "Bharat\nDirected by Ali Abbas Zafar, Bharat is a drama film that was released on 5 June 2019. It was produced by T-Series Films, Salman Khan Films and Reel Life Productions. The main cast includes Salman Khan, Katrina Kaif, Tabu, Sunil Grover and Disha Patani. A man separated from his father during Partition keeps a promise to look after his family for decades. The story deals with family and history."
+    },
+    {
+      "movieId": "m141",
+      "title": "Kabir Singh",
+      "pageNumber": 25,
+      "text": "Kabir Singh\nKabir Singh was released on 21 June 2019. It is a romance and drama film directed by Sandeep Reddy Vanga. It was produced by T-Series Films and Cine1 Studios. The main cast includes Shahid Kapoor, Kiara Advani, Soham Majumdar, Arjan Bajwa, Kamini Kaushal, Nikita Dutta and Suresh Oberoi. A brilliant surgeon with a violent temper destroys himself after the woman he loves marries someone else. The main themes are love and obsession."
+    },
+    {
+      "movieId": "m142",
+      "title": "Article 15",
+      "pageNumber": 25,
+      "text": "Article 15\nArticle 15 is a crime and drama film directed by Anubhav Sinha. It was released on 28 June 2019. Ayushmann Khurrana, Isha Talwar, Nassar, Manoj Pahwa, Sayani Gupta, Kumud Mishra and Mohammed Zeeshan Ayyub play the main roles. The film was produced by Zee Studios and Benaras Media Works. A young police officer investigates caste crimes in a village in north India. The story deals with justice and social change."
+    },
+    {
+      "movieId": "m143",
+      "title": "Super 30",
+      "pageNumber": 25,
+      "text": "Super 30\nDirected by Vikas Bahl, Super 30 is a biographical and drama film that was released on 12 July 2019. Hrithik Roshan, Mrunal Thakur, Amit Sadh and Pankaj Tripathi play the main roles. The film was produced by Reliance Entertainment, HRX Films, Nadiadwala Grandson Entertainment and Phantom Films. Mathematician Anand Kumar trains poor students for the IIT entrance examination. The main themes are ambition and social change."
+    },
+    {
+      "movieId": "m144",
+      "title": "Batla House",
+      "pageNumber": 25,
+      "text": "Batla House\nBatla House was released on 15 August 2019. It is an action and thriller film directed by Nikkhil Advani. John Abraham and Mrunal Thakur play the main roles. The film was produced by T-Series Films and Emmay Entertainment. A police officer faces public anger and self-doubt after a 2008 shootout in Delhi. The story deals with justice and crime."
+    },
+    {
+      "movieId": "m145",
+      "title": "Mission Mangal",
+      "pageNumber": 26,
+      "text": "Mission Mangal\nMission Mangal is a drama film directed by Jagan Shakti. It was released on 15 August 2019. The film stars Akshay Kumar, Vidya Balan, Sonakshi Sinha, Taapsee Pannu, Kirti Kulhari, Nithya Menen and Sharman Joshi. It was produced by Fox Star Studios, Cape of Good Films and Hope Productions. A team of scientists prepares India's first space mission to Mars. The main themes are ambition and patriotism."
+    },
+    {
+      "movieId": "m146",
+      "title": "Chhichhore",
+      "pageNumber": 26,
+      "text": "Chhichhore\nDirected by Nitesh Tiwari, Chhichhore is a comedy and drama film that was released on 6 September 2019. The film stars Sushant Singh Rajput, Shraddha Kapoor, Varun Sharma, Tahir Raj Bhasin, Naveen Polishetty, Tushar Pandey and Prateik Babbar. It was produced by Fox Star Studios, Nadiadwala Grandson Entertainment and Earthsky Pictures. Old college friends reunite at a hospital and tell a sick teenager about their years as so-called losers. The story deals with friendship, family and ambition."
+    },
+    {
+      "movieId": "m147",
+      "title": "Dream Girl",
+      "pageNumber": 26,
+      "text": "Dream Girl\nDream Girl was released on 13 September 2019. It is a comedy film directed by Raaj Shaandilyaa. The film stars Ayushmann Khurrana and Nushrratt Bharuccha. It was produced by Balaji Motion Pictures. A man working at a call centre uses a woman's voice, and several callers fall in love with her. The main themes are deception and love."
+    },
+    {
+      "movieId": "m148",
+      "title": "War",
+      "pageNumber": 26,
+      "text": "War\nWar is a spy and action film directed by Siddharth Anand. It was released on 2 October 2019. It was produced by Yash Raj Films. The main cast includes Hrithik Roshan, Tiger Shroff and Vaani Kapoor. An Indian agent is ordered to eliminate his former mentor, who has gone rogue. The story deals with espionage and patriotism."
+    },
+    {
+      "movieId": "m149",
+      "title": "Housefull 4",
+      "pageNumber": 26,
+      "text": "Housefull 4\nDirected by Farhad Samji, Housefull 4 is a comedy film that was released on 25 October 2019. The film is a sequel to Housefull 3 (2016). It was produced by Fox Star Studios and Nadiadwala Grandson Entertainment. The main cast includes Akshay Kumar, Riteish Deshmukh, Bobby Deol, Kriti Sanon, Pooja Hegde, Kriti Kharbanda and Rana Daggubati. A man realises that he and his brothers are about to marry the wrong partners from their previous lives. The main themes are love and marriage."
+    },
+    {
+      "movieId": "m150",
+      "title": "Bala",
+      "pageNumber": 27,
+      "text": "Bala\nBala was released on 8 November 2019. It is a comedy and drama film directed by Amar Kaushik. It was produced by Maddock Films and Jio Studios. The main cast includes Ayushmann Khurrana, Bhumi Pednekar, Yami Gautam, Saurabh Shukla, Jaaved Jaaferi and Seema Pahwa. A young man in Kanpur struggles with early hair loss and his own confidence. The story deals with identity and marriage."
+    },
+    {
+      "movieId": "m151",
+      "title": "Panipat",
+      "pageNumber": 27,
+      "text": "Panipat\nPanipat is a historical and war film directed by Ashutosh Gowariker. It was released on 6 December 2019. Arjun Kapoor, Sanjay Dutt, Kriti Sanon and Mohnish Bahl play the main roles. The film was produced by Ashutosh Gowariker Productions and Vision World Films. Maratha commander Sadashiv Rao Bhau faces the Afghan ruler Ahmad Shah Abdali in the Third Battle of Panipat in 1761. The main themes are history and war."
+    },
+    {
+      "movieId": "m152",
+      "title": "Pati Patni Aur Woh",
+      "pageNumber": 27,
+      "text": "Pati Patni Aur Woh\nDirected by Mudassar Aziz, Pati Patni Aur Woh is a romance and comedy film that was released on 6 December 2019. Kartik Aaryan, Bhumi Pednekar and Ananya Panday play the main roles. The film was produced by T-Series Films and B. R. Studios. A married government engineer in Kanpur lies about his wife to impress another woman. The story deals with marriage and deception."
+    },
+    {
+      "movieId": "m153",
+      "title": "Mardaani 2",
+      "pageNumber": 27,
+      "text": "Mardaani 2\nMardaani 2 was released on 13 December 2019. It is an action and thriller film directed by Gopi Puthran. The film is a sequel to Mardaani (2014). Rani Mukerji, Vishal Jethwa and Jisshu Sengupta play the main roles. The film was produced by Yash Raj Films. Police officer Shivani Shivaji Roy hunts a young serial offender in the city of Kota. The main themes are crime and justice."
+    },
+    {
+      "movieId": "m154",
+      "title": "Dabangg 3",
+      "pageNumber": 27,
+      "text": "Dabangg 3\nDabangg 3 is an action and comedy film directed by Prabhu Deva. It was released on 20 December 2019. The film is a sequel to Dabangg 2 (2012). The film stars Salman Khan, Sonakshi Sinha, Sudeep, Saiee Manjrekar and Arbaaz Khan. It was produced by Salman Khan Films, Arbaaz Khan Production and Saffron Broadcast & Media. Police officer Chulbul Pandey faces an enemy from his past who is linked to his first love. The story deals with revenge and family."
+    },
+    {
+      "movieId": "m155",
+      "title": "Good Newwz",
+      "pageNumber": 27,
+      "text": "Good Newwz\nDirected by Raj Mehta, Good Newwz is a comedy and drama film that was released on 27 December 2019. The film stars Akshay Kumar, Kareena Kapoor Khan, Diljit Dosanjh and Kiara Advani. It was produced by Zee Studios, Dharma Productions and Cape of Good Films. Two couples with the same surname find that their samples were mixed up during fertility treatment. The main themes are family and marriage."
+    },
+    {
+      "movieId": "m156",
+      "title": "Padmaavat",
+      "pageNumber": 28,
+      "text": "Padmaavat\nPadmaavat was released on 25 January 2018. It is a historical and drama film directed by Sanjay Leela Bhansali. The film stars Deepika Padukone, Ranveer Singh, Shahid Kapoor and Aditi Rao Hydari. It was produced by Paramount Pictures, Viacom18 Studios and Bhansali Productions. Sultan Alauddin Khilji attacks Chittor because of his obsession with its queen. The story deals with history, war and obsession."
+    },
+    {
+      "movieId": "m157",
+      "title": "Pad Man",
+      "pageNumber": 28,
+      "text": "Pad Man\nPad Man is a biographical and drama film directed by R. Balki. It was released on 9 February 2018. It was produced by Mrs Funnybones Movies, Columbia Pictures, KriArj Entertainment, Cape of Good Films and Hope Productions. The main cast includes Akshay Kumar, Sonam Kapoor and Radhika Apte. A village inventor creates a low-cost machine for making sanitary pads. The main themes are social change and ambition."
+    },
+    {
+      "movieId": "m158",
+      "title": "Sonu Ke Titu Ki Sweety",
+      "pageNumber": 28,
+      "text": "Sonu Ke Titu Ki Sweety\nDirected by Luv Ranjan, Sonu Ke Titu Ki Sweety is a romance and comedy film that was released on 23 February 2018. It was produced by T-Series Films and Luv Films. The main cast includes Kartik Aaryan, Nushrratt Bharuccha and Sunny Singh. A man tries to stop his best friend's wedding because he does not trust the bride. The story deals with friendship and marriage."
+    },
+    {
+      "movieId": "m159",
+      "title": "Raid",
+      "pageNumber": 28,
+      "text": "Raid\nRaid was released on 16 March 2018. It is a crime and thriller film directed by Raj Kumar Gupta. It was produced by T-Series Films and Panorama Studios. The main cast includes Ajay Devgn, Ileana D'Cruz and Saurabh Shukla. An honest income tax officer searches the mansion of a powerful politician in 1980s Uttar Pradesh. The main themes are corruption and justice."
+    },
+    {
+      "movieId": "m160",
+      "title": "Baaghi 2",
+      "pageNumber": 28,
+      "text": "Baaghi 2\nBaaghi 2 is an action and thriller film directed by Ahmed Khan. It was released on 30 March 2018. The film is a spiritual sequel to Baaghi (2016). Tiger Shroff, Disha Patani, Manoj Bajpayee, Randeep Hooda and Prateik Babbar play the main roles. The film was produced by Fox Star Studios and Nadiadwala Grandson Entertainment. An army commando helps his former girlfriend search for her kidnapped daughter in Goa. The story deals with love and crime."
+    },
+    {
+      "movieId": "m161",
+      "title": "October",
+      "pageNumber": 28,
+      "text": "October\nDirected by Shoojit Sircar, October is a romance and drama film that was released on 13 April 2018. Varun Dhawan, Banita Sandhu and Gitanjali Rao play the main roles. The film was produced by Rising Sun Films and Kino Works. A careless hotel trainee devotes himself to a colleague who falls into a coma after an accident. The main themes are love and grief."
+    },
+    {
+      "movieId": "m162",
+      "title": "Raazi",
+      "pageNumber": 29,
+      "text": "Raazi\nRaazi was released on 11 May 2018. It is a spy and thriller film directed by Meghna Gulzar. Alia Bhatt and Vicky Kaushal play the main roles. The film was produced by Junglee Pictures and Dharma Productions. A young Indian woman marries into a Pakistani military family in 1971 in order to spy for India. The story deals with espionage, patriotism and marriage."
+    },
+    {
+      "movieId": "m163",
+      "title": "Parmanu: The Story of Pokhran",
+      "pageNumber": 29,
+      "text": "Parmanu: The Story of Pokhran\nParmanu: The Story of Pokhran is a historical and thriller film directed by Abhishek Sharma. It was released on 25 May 2018. The film stars John Abraham, Diana Penty and Boman Irani. It was produced by Zee Studios, Kyta Productions, Pooja Entertainment and JA Entertainment. A team secretly prepares India's 1998 nuclear tests at Pokhran while avoiding American satellites. The main themes are patriotism and espionage."
+    },
+    {
+      "movieId": "m164",
+      "title": "Sanju",
+      "pageNumber": 29,
+      "text": "Sanju\nDirected by Rajkumar Hirani, Sanju is a biographical and drama film that was released on 29 June 2018. The film stars Ranbir Kapoor. It was produced by Fox Star Studios, Vinod Chopra Films and Rajkumar Hirani Films. The film tells the life story of a Hindi film actor, from his drug addiction to his time in prison. The story deals with family and friendship."
+    },
+    {
+      "movieId": "m165",
+      "title": "Dhadak",
+      "pageNumber": 29,
+      "text": "Dhadak\nDhadak was released on 20 July 2018. It is a romance and drama film directed by Shashank Khaitan. The film stars Ishaan Khatter and Janhvi Kapoor. It was produced by Zee Studios and Dharma Productions. A young couple from Udaipur run away together because her powerful family opposes the match. The main themes are love and social change."
+    },
+    {
+      "movieId": "m166",
+      "title": "Mulk",
+      "pageNumber": 29,
+      "text": "Mulk\nMulk is a legal and drama film directed by Anubhav Sinha. It was released on 3 August 2018. It was produced by Soham Rockstar Entertainment and Benaras Media Works. The main cast includes Rishi Kapoor, Taapsee Pannu, Prateik Babbar, Rajat Kapoor, Ashutosh Rana, Manoj Pahwa and Neena Gupta. A Muslim family in Varanasi fights in court to clear its name after one member joins a terror plot. The story deals with justice, identity and family."
+    },
+    {
+      "movieId": "m167",
+      "title": "Gold",
+      "pageNumber": 29,
+      "text": "Gold\nDirected by Reema Kagti, Gold is a sports and historical film that was released on 15 August 2018. It was produced by Excel Entertainment. The main cast includes Akshay Kumar, Kunal Kapoor, Mouni Roy and Amit Sadh. A team manager dreams of winning India's first hockey gold medal as a free nation at the 1948 Olympics. The main themes are sports, patriotism and history."
+    },
+    {
+      "movieId": "m168",
+      "title": "Satyameva Jayate",
+      "pageNumber": 30,
+      "text": "Satyameva Jayate\nSatyameva Jayate was released on 15 August 2018. It is an action and thriller film directed by Milap Zaveri. It was produced by T-Series Films and Emmay Entertainment. The main cast includes John Abraham, Manoj Bajpayee, Aisha Sharma and Amruta Khanvilkar. A vigilante kills corrupt police officers in Mumbai while an honest officer tries to catch him. The story deals with corruption, justice and revenge."
+    },
+    {
+      "movieId": "m169",
+      "title": "Stree",
+      "pageNumber": 30,
+      "text": "Stree\nStree is a horror and comedy film directed by Amar Kaushik. It was released on 31 August 2018. Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi and Aparshakti Khurana play the main roles. The film was produced by Maddock Films, D2R Films and Jio Studios. The men of Chanderi live in fear of a female spirit who abducts them at night during a festival. The main themes are the supernatural and friendship."
+    },
+    {
+      "movieId": "m170",
+      "title": "Manmarziyaan",
+      "pageNumber": 30,
+      "text": "Manmarziyaan\nDirected by Anurag Kashyap, Manmarziyaan is a romance and drama film that was released on 14 September 2018. Abhishek Bachchan, Taapsee Pannu and Vicky Kaushal play the main roles. The film was produced by Eros International, Colour Yellow Productions and Phantom Films. A free-spirited woman in Amritsar is torn between her unreliable boyfriend and the calm man she marries. The story deals with love and marriage."
+    },
+    {
+      "movieId": "m171",
+      "title": "Andhadhun",
+      "pageNumber": 30,
+      "text": "Andhadhun\nAndhadhun was released on 5 October 2018. It is a crime and thriller film directed by Sriram Raghavan. Ayushmann Khurrana, Tabu and Radhika Apte play the main roles. The film was produced by Viacom18 Studios and Matchbox Pictures. A pianist who pretends to be blind becomes caught up in the murder of a former film star. The main themes are deception and crime."
+    },
+    {
+      "movieId": "m172",
+      "title": "Badhaai Ho",
+      "pageNumber": 30,
+      "text": "Badhaai Ho\nBadhaai Ho is a comedy and drama film directed by Amit Sharma. It was released on 18 October 2018. The film stars Ayushmann Khurrana, Neena Gupta, Gajraj Rao, Surekha Sikri and Sanya Malhotra. It was produced by Junglee Pictures and Chrome Pictures. A grown man is embarrassed when his middle-aged parents announce that they are expecting a baby. The story deals with family."
+    },
+    {
+      "movieId": "m173",
+      "title": "Kedarnath",
+      "pageNumber": 30,
+      "text": "Kedarnath\nDirected by Abhishek Kapoor, Kedarnath is a romance and drama film that was released on 7 December 2018. The film stars Sushant Singh Rajput and Sara Ali Khan. It was produced by RSVP Movies and Guy in the Sky Pictures. A Hindu priest's daughter and a Muslim porter fall in love before the 2013 floods in Uttarakhand. The main themes are love and survival."
+    },
+    {
+      "movieId": "m174",
+      "title": "Zero",
+      "pageNumber": 31,
+      "text": "Zero\nZero was released on 21 December 2018. It is a romance and drama film directed by Aanand L. Rai. The film stars Shah Rukh Khan, Anushka Sharma, Katrina Kaif, Abhay Deol and Tigmanshu Dhulia. It was produced by Red Chillies Entertainment and Colour Yellow Productions. A short man from Meerut becomes involved with a scientist who has cerebral palsy and with a famous actress. The story deals with love and ambition."
+    },
+    {
+      "movieId": "m175",
+      "title": "Simmba",
+      "pageNumber": 31,
+      "text": "Simmba\nSimmba is an action and comedy film directed by Rohit Shetty. It was released on 28 December 2018. It was produced by Reliance Entertainment, Dharma Productions and Rohit Shetty Picturez. The main cast includes Ranveer Singh, Sara Ali Khan and Sonu Sood. A corrupt police officer changes his ways after a crime affects a young woman he treats as a sister. The main themes are corruption and justice."
+    }
+  ]
+}

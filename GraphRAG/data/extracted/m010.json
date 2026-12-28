@@ -1,0 +1,31 @@
+{
+  "movieId": "m010",
+  "title": "Drishyam: The Conclusion",
+  "releaseDate": "2026-10-02",
+  "directors": [
+    "Abhishek Pathak"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Tabu",
+    "Shriya Saran",
+    "Jaideep Ahlawat",
+    "Rajat Kapoor",
+    "Prakash Raj"
+  ],
+  "companies": [
+    "Panorama Studios",
+    "Star Studio18"
+  ],
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Deception",
+    "Family"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Drishyam 2 (2022)"
+}

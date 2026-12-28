@@ -1,0 +1,31 @@
+{
+  "movieId": "m005",
+  "title": "Dhurandhar: The Revenge",
+  "releaseDate": "2026-03-19",
+  "directors": [
+    "Aditya Dhar"
+  ],
+  "actors": [
+    "Ranveer Singh",
+    "Arjun Rampal",
+    "Sanjay Dutt",
+    "R. Madhavan",
+    "Sara Arjun",
+    "Rakesh Bedi"
+  ],
+  "companies": [
+    "Jio Studios",
+    "B62 Studios"
+  ],
+  "genres": [
+    "Spy",
+    "Action"
+  ],
+  "themes": [
+    "Espionage",
+    "Revenge",
+    "Patriotism"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Dhurandhar (2025)"
+}

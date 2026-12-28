@@ -1,0 +1,28 @@
+{
+  "movieId": "m007",
+  "title": "Pati Patni Aur Woh Do",
+  "releaseDate": "2026-05-15",
+  "directors": [
+    "Mudassar Aziz"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Sara Ali Khan",
+    "Wamiqa Gabbi",
+    "Rakul Preet Singh"
+  ],
+  "companies": [
+    "T-Series Films",
+    "B. R. Studios"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Marriage",
+    "Deception"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Pati Patni Aur Woh (2019)"
+}
