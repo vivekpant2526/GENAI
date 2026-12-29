@@ -1,0 +1,31 @@
+{
+  "movieId": "m138",
+  "title": "Kesari",
+  "releaseDate": "2019-03-21",
+  "directors": [
+    "Anurag Singh"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Parineeti Chopra",
+    "Mir Sarwar",
+    "Ashwath Bhatt"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Dharma Productions",
+    "Cape of Good Films",
+    "Azure Entertainment"
+  ],
+  "genres": [
+    "Historical",
+    "War"
+  ],
+  "themes": [
+    "War",
+    "History",
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

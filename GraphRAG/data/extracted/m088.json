@@ -1,0 +1,31 @@
+{
+  "movieId": "m088",
+  "title": "Rocky Aur Rani Kii Prem Kahaani",
+  "releaseDate": "2023-07-28",
+  "directors": [
+    "Karan Johar"
+  ],
+  "actors": [
+    "Ranveer Singh",
+    "Alia Bhatt",
+    "Jaya Bachchan",
+    "Dharmendra",
+    "Shabana Azmi",
+    "Tota Roy Chowdhury",
+    "Churni Ganguly"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

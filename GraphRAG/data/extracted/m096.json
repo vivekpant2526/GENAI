@@ -1,0 +1,25 @@
+{
+  "movieId": "m096",
+  "title": "Mission Raniganj",
+  "releaseDate": "2023-10-06",
+  "directors": [
+    "Tinu Suresh Desai"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Parineeti Chopra"
+  ],
+  "companies": [
+    "Pooja Entertainment",
+    "Ajay Kapoor Productions"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,29 @@
+{
+  "movieId": "m124",
+  "title": "Vikram Vedha",
+  "releaseDate": "2022-09-30",
+  "directors": [
+    "Pushkar-Gayathri"
+  ],
+  "actors": [
+    "Hrithik Roshan",
+    "Saif Ali Khan",
+    "Radhika Apte"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Reliance Entertainment",
+    "YNOT Studios",
+    "Friday Filmworks"
+  ],
+  "genres": [
+    "Action",
+    "Crime"
+  ],
+  "themes": [
+    "Crime",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

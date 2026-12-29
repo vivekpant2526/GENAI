@@ -1,0 +1,29 @@
+{
+  "movieId": "m064",
+  "title": "Bad Newz",
+  "releaseDate": "2024-07-19",
+  "directors": [
+    "Anand Tiwari"
+  ],
+  "actors": [
+    "Vicky Kaushal",
+    "Triptii Dimri",
+    "Ammy Virk",
+    "Neha Dhupia"
+  ],
+  "companies": [
+    "Amazon MGM Studios",
+    "Dharma Productions",
+    "Leo Media Collective"
+  ],
+  "genres": [
+    "Comedy",
+    "Romance"
+  ],
+  "themes": [
+    "Love",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,31 @@
+{
+  "movieId": "m141",
+  "title": "Kabir Singh",
+  "releaseDate": "2019-06-21",
+  "directors": [
+    "Sandeep Reddy Vanga"
+  ],
+  "actors": [
+    "Shahid Kapoor",
+    "Kiara Advani",
+    "Soham Majumdar",
+    "Arjan Bajwa",
+    "Kamini Kaushal",
+    "Nikita Dutta",
+    "Suresh Oberoi"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Cine1 Studios"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Obsession"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

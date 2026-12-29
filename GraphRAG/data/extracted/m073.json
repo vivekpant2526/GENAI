@@ -1,0 +1,28 @@
+{
+  "movieId": "m073",
+  "title": "Bhool Bhulaiyaa 3",
+  "releaseDate": "2024-11-01",
+  "directors": [
+    "Anees Bazmee"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Vidya Balan",
+    "Madhuri Dixit",
+    "Triptii Dimri"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Cine1 Studios"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Deception"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Bhool Bhulaiyaa 2 (2022)"
+}

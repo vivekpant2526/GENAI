@@ -1,0 +1,30 @@
+{
+  "movieId": "m110",
+  "title": "Runway 34",
+  "releaseDate": "2022-04-29",
+  "directors": [
+    "Ajay Devgn"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Amitabh Bachchan",
+    "Rakul Preet Singh",
+    "Boman Irani"
+  ],
+  "companies": [
+    "Bombay Stencil",
+    "Good Karma Films",
+    "White Falcon Films",
+    "Devgn Films"
+  ],
+  "genres": [
+    "Thriller",
+    "Drama"
+  ],
+  "themes": [
+    "Survival",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,28 @@
+{
+  "movieId": "m120",
+  "title": "Raksha Bandhan",
+  "releaseDate": "2022-08-11",
+  "directors": [
+    "Aanand L. Rai"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Bhumi Pednekar"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Colour Yellow Productions",
+    "Cape of Good Films"
+  ],
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "themes": [
+    "Family",
+    "Marriage",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,25 @@
+{
+  "movieId": "m038",
+  "title": "Homebound",
+  "releaseDate": "2025-09-26",
+  "directors": [
+    "Neeraj Ghaywan"
+  ],
+  "actors": [
+    "Ishaan Khatter",
+    "Vishal Jethwa",
+    "Janhvi Kapoor"
+  ],
+  "companies": [
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Friendship",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

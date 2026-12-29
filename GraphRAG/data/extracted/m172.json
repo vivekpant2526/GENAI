@@ -1,0 +1,28 @@
+{
+  "movieId": "m172",
+  "title": "Badhaai Ho",
+  "releaseDate": "2018-10-18",
+  "directors": [
+    "Amit Sharma"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Neena Gupta",
+    "Gajraj Rao",
+    "Surekha Sikri",
+    "Sanya Malhotra"
+  ],
+  "companies": [
+    "Junglee Pictures",
+    "Chrome Pictures"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

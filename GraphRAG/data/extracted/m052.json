@@ -1,0 +1,29 @@
+{
+  "movieId": "m052",
+  "title": "Shaitaan",
+  "releaseDate": "2024-03-08",
+  "directors": [
+    "Vikas Bahl"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "R. Madhavan",
+    "Jyothika"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Devgn Films",
+    "Panorama Studios",
+    "Good Co."
+  ],
+  "genres": [
+    "Horror",
+    "Thriller"
+  ],
+  "themes": [
+    "Supernatural",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

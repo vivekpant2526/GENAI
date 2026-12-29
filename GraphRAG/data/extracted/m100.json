@@ -1,0 +1,30 @@
+{
+  "movieId": "m100",
+  "title": "Animal",
+  "releaseDate": "2023-12-01",
+  "directors": [
+    "Sandeep Reddy Vanga"
+  ],
+  "actors": [
+    "Ranbir Kapoor",
+    "Anil Kapoor",
+    "Bobby Deol",
+    "Rashmika Mandanna",
+    "Triptii Dimri"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Bhadrakali Pictures",
+    "Cine1 Studios"
+  ],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Revenge"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

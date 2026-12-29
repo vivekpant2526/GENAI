@@ -1,0 +1,27 @@
+{
+  "movieId": "m011",
+  "title": "Fateh",
+  "releaseDate": "2025-01-10",
+  "directors": [
+    "Sonu Sood"
+  ],
+  "actors": [
+    "Sonu Sood",
+    "Naseeruddin Shah",
+    "Jacqueline Fernandez"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Shakti Sagar Productions"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

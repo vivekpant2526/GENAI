@@ -1,0 +1,29 @@
+{
+  "movieId": "m168",
+  "title": "Satyameva Jayate",
+  "releaseDate": "2018-08-15",
+  "directors": [
+    "Milap Zaveri"
+  ],
+  "actors": [
+    "John Abraham",
+    "Manoj Bajpayee",
+    "Aisha Sharma",
+    "Amruta Khanvilkar"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Emmay Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Corruption",
+    "Justice",
+    "Revenge"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

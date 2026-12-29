@@ -1,0 +1,29 @@
+{
+  "movieId": "m169",
+  "title": "Stree",
+  "releaseDate": "2018-08-31",
+  "directors": [
+    "Amar Kaushik"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Shraddha Kapoor",
+    "Pankaj Tripathi",
+    "Aparshakti Khurana"
+  ],
+  "companies": [
+    "Maddock Films",
+    "D2R Films",
+    "Jio Studios"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

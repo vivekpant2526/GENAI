@@ -1,0 +1,26 @@
+{
+  "movieId": "m047",
+  "title": "Merry Christmas",
+  "releaseDate": "2024-01-12",
+  "directors": [
+    "Sriram Raghavan"
+  ],
+  "actors": [
+    "Katrina Kaif",
+    "Vijay Sethupathi"
+  ],
+  "companies": [
+    "Tips Industries",
+    "Matchbox Pictures"
+  ],
+  "genres": [
+    "Mystery",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

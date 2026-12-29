@@ -1,0 +1,30 @@
+{
+  "movieId": "m130",
+  "title": "Drishyam 2",
+  "releaseDate": "2022-11-18",
+  "directors": [
+    "Abhishek Pathak"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Tabu",
+    "Akshaye Khanna",
+    "Shriya Saran"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Viacom18 Studios",
+    "Panorama Studios"
+  ],
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "themes": [
+    "Family",
+    "Deception",
+    "Crime"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Drishyam (2015)"
+}

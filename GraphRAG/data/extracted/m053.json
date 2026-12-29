@@ -1,0 +1,29 @@
+{
+  "movieId": "m053",
+  "title": "Yodha",
+  "releaseDate": "2024-03-15",
+  "directors": [
+    "Sagar Ambre",
+    "Pushkar Ojha"
+  ],
+  "actors": [
+    "Sidharth Malhotra",
+    "Raashii Khanna",
+    "Disha Patani"
+  ],
+  "companies": [
+    "Amazon MGM Studios",
+    "Dharma Productions",
+    "Mentor Disciple Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Patriotism",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,29 @@
+{
+  "movieId": "m018",
+  "title": "Superboys of Malegaon",
+  "releaseDate": "2025-02-28",
+  "directors": [
+    "Reema Kagti"
+  ],
+  "actors": [
+    "Adarsh Gourav",
+    "Vineet Kumar Singh",
+    "Shashank Arora",
+    "Anuj Singh Duhan"
+  ],
+  "companies": [
+    "Amazon MGM Studios",
+    "Excel Entertainment",
+    "Tiger Baby Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Friendship",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

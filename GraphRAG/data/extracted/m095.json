@@ -1,0 +1,28 @@
+{
+  "movieId": "m095",
+  "title": "Fukrey 3",
+  "releaseDate": "2023-09-28",
+  "directors": [
+    "Mrighdeep Singh Lamba"
+  ],
+  "actors": [
+    "Pulkit Samrat",
+    "Varun Sharma",
+    "Pankaj Tripathi",
+    "Richa Chadha",
+    "Manjot Singh"
+  ],
+  "companies": [
+    "Reliance Entertainment",
+    "Excel Entertainment"
+  ],
+  "genres": [
+    "Comedy"
+  ],
+  "themes": [
+    "Friendship",
+    "Corruption"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Fukrey Returns (2017)"
+}

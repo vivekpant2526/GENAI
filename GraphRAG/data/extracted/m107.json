@@ -1,0 +1,27 @@
+{
+  "movieId": "m107",
+  "title": "Attack: Part 1",
+  "releaseDate": "2022-04-01",
+  "directors": [
+    "Lakshya Raj Anand"
+  ],
+  "actors": [
+    "John Abraham",
+    "Jacqueline Fernandez",
+    "Rakul Preet Singh"
+  ],
+  "companies": [
+    "Pen Studios",
+    "JA Entertainment",
+    "Ajay Kapoor Productions"
+  ],
+  "genres": [
+    "Action",
+    "Science Fiction"
+  ],
+  "themes": [
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,30 @@
+{
+  "movieId": "m154",
+  "title": "Dabangg 3",
+  "releaseDate": "2019-12-20",
+  "directors": [
+    "Prabhu Deva"
+  ],
+  "actors": [
+    "Salman Khan",
+    "Sonakshi Sinha",
+    "Sudeep",
+    "Saiee Manjrekar",
+    "Arbaaz Khan"
+  ],
+  "companies": [
+    "Salman Khan Films",
+    "Arbaaz Khan Production",
+    "Saffron Broadcast & Media"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Revenge",
+    "Family"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Dabangg 2 (2012)"
+}

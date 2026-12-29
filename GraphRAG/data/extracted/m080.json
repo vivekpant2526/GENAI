@@ -1,0 +1,27 @@
+{
+  "movieId": "m080",
+  "title": "Tu Jhoothi Main Makkaar",
+  "releaseDate": "2023-03-08",
+  "directors": [
+    "Luv Ranjan"
+  ],
+  "actors": [
+    "Ranbir Kapoor",
+    "Shraddha Kapoor"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Luv Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Romance"
+  ],
+  "themes": [
+    "Deception",
+    "Family",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

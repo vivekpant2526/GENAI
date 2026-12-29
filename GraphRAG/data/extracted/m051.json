@@ -1,0 +1,31 @@
+{
+  "movieId": "m051",
+  "title": "Laapataa Ladies",
+  "releaseDate": "2024-03-01",
+  "directors": [
+    "Kiran Rao"
+  ],
+  "actors": [
+    "Nitanshi Goel",
+    "Pratibha Ranta",
+    "Sparsh Srivastav",
+    "Ravi Kishan",
+    "Chhaya Kadam"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Aamir Khan Productions",
+    "Kindling Pictures"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Identity",
+    "Marriage",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

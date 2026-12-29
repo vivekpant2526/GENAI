@@ -1,0 +1,30 @@
+{
+  "movieId": "m065",
+  "title": "Auron Mein Kahan Dum Tha",
+  "releaseDate": "2024-08-02",
+  "directors": [
+    "Neeraj Pandey"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Tabu",
+    "Jimmy Sheirgill",
+    "Shantanu Maheshwari",
+    "Saiee Manjrekar"
+  ],
+  "companies": [
+    "Friday Filmworks",
+    "Panorama Studios",
+    "NH Studioz"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

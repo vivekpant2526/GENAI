@@ -1,0 +1,32 @@
+{
+  "movieId": "m045",
+  "title": "Dhurandhar",
+  "releaseDate": "2025-12-05",
+  "directors": [
+    "Aditya Dhar"
+  ],
+  "actors": [
+    "Ranveer Singh",
+    "Akshaye Khanna",
+    "Sanjay Dutt",
+    "Arjun Rampal",
+    "R. Madhavan",
+    "Sara Arjun",
+    "Rakesh Bedi"
+  ],
+  "companies": [
+    "Jio Studios",
+    "B62 Studios"
+  ],
+  "genres": [
+    "Action",
+    "Spy"
+  ],
+  "themes": [
+    "Espionage",
+    "Patriotism",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

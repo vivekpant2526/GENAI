@@ -1,0 +1,30 @@
+{
+  "movieId": "m143",
+  "title": "Super 30",
+  "releaseDate": "2019-07-12",
+  "directors": [
+    "Vikas Bahl"
+  ],
+  "actors": [
+    "Hrithik Roshan",
+    "Mrunal Thakur",
+    "Amit Sadh",
+    "Pankaj Tripathi"
+  ],
+  "companies": [
+    "Reliance Entertainment",
+    "HRX Films",
+    "Nadiadwala Grandson Entertainment",
+    "Phantom Films"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

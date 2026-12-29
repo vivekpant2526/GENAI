@@ -1,0 +1,28 @@
+{
+  "movieId": "m070",
+  "title": "The Buckingham Murders",
+  "releaseDate": "2024-09-13",
+  "directors": [
+    "Hansal Mehta"
+  ],
+  "actors": [
+    "Kareena Kapoor Khan",
+    "Ash Tandon",
+    "Ranveer Brar",
+    "Keith Allen"
+  ],
+  "companies": [
+    "Balaji Motion Pictures",
+    "Mahana Films"
+  ],
+  "genres": [
+    "Mystery",
+    "Crime"
+  ],
+  "themes": [
+    "Grief",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

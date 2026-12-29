@@ -1,0 +1,34 @@
+{
+  "movieId": "m074",
+  "title": "Singham Again",
+  "releaseDate": "2024-11-01",
+  "directors": [
+    "Rohit Shetty"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Kareena Kapoor Khan",
+    "Akshay Kumar",
+    "Ranveer Singh",
+    "Deepika Padukone",
+    "Tiger Shroff",
+    "Arjun Kapoor",
+    "Jackie Shroff"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Reliance Entertainment",
+    "Cinergy",
+    "Devgn Films",
+    "Rohit Shetty Picturez"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "themes": [
+    "Justice",
+    "Family"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Singham Returns (2014)"
+}

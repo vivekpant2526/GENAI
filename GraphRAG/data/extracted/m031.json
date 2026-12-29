@@ -1,0 +1,25 @@
+{
+  "movieId": "m031",
+  "title": "Saiyaara",
+  "releaseDate": "2025-07-18",
+  "directors": [
+    "Mohit Suri"
+  ],
+  "actors": [
+    "Ahaan Panday",
+    "Aneet Padda"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Romance",
+    "Musical"
+  ],
+  "themes": [
+    "Love",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

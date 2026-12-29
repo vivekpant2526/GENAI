@@ -1,0 +1,26 @@
+{
+  "movieId": "m034",
+  "title": "War 2",
+  "releaseDate": "2025-08-14",
+  "directors": [
+    "Ayan Mukerji"
+  ],
+  "actors": [
+    "Hrithik Roshan",
+    "N. T. Rama Rao Jr.",
+    "Kiara Advani"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Spy"
+  ],
+  "themes": [
+    "Espionage",
+    "Patriotism"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "War (2019)"
+}

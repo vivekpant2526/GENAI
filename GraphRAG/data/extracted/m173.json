@@ -1,0 +1,26 @@
+{
+  "movieId": "m173",
+  "title": "Kedarnath",
+  "releaseDate": "2018-12-07",
+  "directors": [
+    "Abhishek Kapoor"
+  ],
+  "actors": [
+    "Sushant Singh Rajput",
+    "Sara Ali Khan"
+  ],
+  "companies": [
+    "RSVP Movies",
+    "Guy in the Sky Pictures"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

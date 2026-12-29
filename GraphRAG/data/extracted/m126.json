@@ -1,0 +1,26 @@
+{
+  "movieId": "m126",
+  "title": "Doctor G",
+  "releaseDate": "2022-10-14",
+  "directors": [
+    "Anubhuti Kashyap"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Rakul Preet Singh",
+    "Shefali Shah"
+  ],
+  "companies": [
+    "Junglee Pictures"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Identity",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

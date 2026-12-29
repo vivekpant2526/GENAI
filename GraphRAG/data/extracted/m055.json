@@ -1,0 +1,28 @@
+{
+  "movieId": "m055",
+  "title": "Crew",
+  "releaseDate": "2024-03-29",
+  "directors": [
+    "Rajesh A. Krishnan"
+  ],
+  "actors": [
+    "Tabu",
+    "Kareena Kapoor Khan",
+    "Kriti Sanon",
+    "Diljit Dosanjh"
+  ],
+  "companies": [
+    "Balaji Motion Pictures",
+    "Anil Kapoor Film & Communication Network"
+  ],
+  "genres": [
+    "Comedy",
+    "Crime"
+  ],
+  "themes": [
+    "Friendship",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

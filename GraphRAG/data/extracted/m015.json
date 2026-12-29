@@ -1,0 +1,27 @@
+{
+  "movieId": "m015",
+  "title": "Loveyapa",
+  "releaseDate": "2025-02-07",
+  "directors": [
+    "Advait Chandan"
+  ],
+  "actors": [
+    "Junaid Khan",
+    "Khushi Kapoor"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Phantom Studios",
+    "AGS Entertainment"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

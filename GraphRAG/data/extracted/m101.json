@@ -1,0 +1,27 @@
+{
+  "movieId": "m101",
+  "title": "Sam Bahadur",
+  "releaseDate": "2023-12-01",
+  "directors": [
+    "Meghna Gulzar"
+  ],
+  "actors": [
+    "Vicky Kaushal",
+    "Sanya Malhotra",
+    "Fatima Sana Shaikh"
+  ],
+  "companies": [
+    "RSVP Movies"
+  ],
+  "genres": [
+    "Biographical",
+    "War"
+  ],
+  "themes": [
+    "Patriotism",
+    "War",
+    "History"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

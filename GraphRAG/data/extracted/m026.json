@@ -1,0 +1,31 @@
+{
+  "movieId": "m026",
+  "title": "Housefull 5",
+  "releaseDate": "2025-06-06",
+  "directors": [
+    "Tarun Mansukhani"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Riteish Deshmukh",
+    "Abhishek Bachchan",
+    "Sanjay Dutt",
+    "Nana Patekar",
+    "Jackie Shroff",
+    "Jacqueline Fernandez",
+    "Sonam Bajwa"
+  ],
+  "companies": [
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Comedy",
+    "Mystery"
+  ],
+  "themes": [
+    "Crime",
+    "Deception"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Housefull 4 (2019)"
+}

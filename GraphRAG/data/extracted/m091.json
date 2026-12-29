@@ -1,0 +1,28 @@
+{
+  "movieId": "m091",
+  "title": "Ghoomer",
+  "releaseDate": "2023-08-18",
+  "directors": [
+    "R. Balki"
+  ],
+  "actors": [
+    "Abhishek Bachchan",
+    "Saiyami Kher",
+    "Shabana Azmi",
+    "Angad Bedi"
+  ],
+  "companies": [
+    "Hope Productions",
+    "Saraswati Entertainment"
+  ],
+  "genres": [
+    "Sports",
+    "Drama"
+  ],
+  "themes": [
+    "Sports",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

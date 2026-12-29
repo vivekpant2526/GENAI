@@ -1,0 +1,27 @@
+{
+  "movieId": "m060",
+  "title": "Mr. & Mrs. Mahi",
+  "releaseDate": "2024-05-31",
+  "directors": [
+    "Sharan Sharma"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Janhvi Kapoor"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Sports",
+    "Romance"
+  ],
+  "themes": [
+    "Sports",
+    "Marriage",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

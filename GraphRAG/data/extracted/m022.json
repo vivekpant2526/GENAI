@@ -1,0 +1,29 @@
+{
+  "movieId": "m022",
+  "title": "Kesari Chapter 2",
+  "releaseDate": "2025-04-18",
+  "directors": [
+    "Karan Singh Tyagi"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "R. Madhavan",
+    "Ananya Panday"
+  ],
+  "companies": [
+    "Dharma Productions",
+    "Cape of Good Films",
+    "Leo Media Collective"
+  ],
+  "genres": [
+    "Historical",
+    "Legal"
+  ],
+  "themes": [
+    "History",
+    "Justice",
+    "Patriotism"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Kesari (2019)"
+}

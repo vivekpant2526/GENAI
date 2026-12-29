@@ -1,0 +1,31 @@
+{
+  "movieId": "m142",
+  "title": "Article 15",
+  "releaseDate": "2019-06-28",
+  "directors": [
+    "Anubhav Sinha"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Isha Talwar",
+    "Nassar",
+    "Manoj Pahwa",
+    "Sayani Gupta",
+    "Kumud Mishra",
+    "Mohammed Zeeshan Ayyub"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Benaras Media Works"
+  ],
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "themes": [
+    "Justice",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

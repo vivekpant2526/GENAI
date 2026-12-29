@@ -1,0 +1,26 @@
+{
+  "movieId": "m144",
+  "title": "Batla House",
+  "releaseDate": "2019-08-15",
+  "directors": [
+    "Nikkhil Advani"
+  ],
+  "actors": [
+    "John Abraham",
+    "Mrunal Thakur"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Emmay Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Justice",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,26 @@
+{
+  "movieId": "m165",
+  "title": "Dhadak",
+  "releaseDate": "2018-07-20",
+  "directors": [
+    "Shashank Khaitan"
+  ],
+  "actors": [
+    "Ishaan Khatter",
+    "Janhvi Kapoor"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

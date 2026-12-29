@@ -1,0 +1,27 @@
+{
+  "movieId": "m099",
+  "title": "Tiger 3",
+  "releaseDate": "2023-11-12",
+  "directors": [
+    "Maneesh Sharma"
+  ],
+  "actors": [
+    "Salman Khan",
+    "Katrina Kaif",
+    "Emraan Hashmi"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Spy"
+  ],
+  "themes": [
+    "Espionage",
+    "Family",
+    "Revenge"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Tiger Zinda Hai (2017)"
+}

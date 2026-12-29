@@ -1,0 +1,29 @@
+{
+  "movieId": "m155",
+  "title": "Good Newwz",
+  "releaseDate": "2019-12-27",
+  "directors": [
+    "Raj Mehta"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Kareena Kapoor Khan",
+    "Diljit Dosanjh",
+    "Kiara Advani"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Dharma Productions",
+    "Cape of Good Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

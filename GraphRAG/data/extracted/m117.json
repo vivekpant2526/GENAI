@@ -1,0 +1,26 @@
+{
+  "movieId": "m117",
+  "title": "Shamshera",
+  "releaseDate": "2022-07-22",
+  "directors": [
+    "Karan Malhotra"
+  ],
+  "actors": [
+    "Ranbir Kapoor",
+    "Sanjay Dutt",
+    "Vaani Kapoor"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Historical"
+  ],
+  "themes": [
+    "Revenge",
+    "History"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

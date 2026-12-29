@@ -1,0 +1,31 @@
+{
+  "movieId": "m056",
+  "title": "Bade Miyan Chote Miyan",
+  "releaseDate": "2024-04-11",
+  "directors": [
+    "Ali Abbas Zafar"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Tiger Shroff",
+    "Prithviraj Sukumaran",
+    "Manushi Chhillar",
+    "Alaya F",
+    "Sonakshi Sinha",
+    "Ronit Roy"
+  ],
+  "companies": [
+    "Pooja Entertainment",
+    "AAZ Films"
+  ],
+  "genres": [
+    "Action",
+    "Science Fiction"
+  ],
+  "themes": [
+    "Patriotism",
+    "Revenge"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m021",
+  "title": "Jaat",
+  "releaseDate": "2025-04-10",
+  "directors": [
+    "Gopichand Malineni"
+  ],
+  "actors": [
+    "Sunny Deol",
+    "Randeep Hooda",
+    "Regina Cassandra",
+    "Saiyami Kher"
+  ],
+  "companies": [
+    "Mythri Movie Makers",
+    "People Media Factory"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "themes": [
+    "Justice",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

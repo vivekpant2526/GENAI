@@ -1,0 +1,26 @@
+{
+  "movieId": "m135",
+  "title": "Gully Boy",
+  "releaseDate": "2019-02-14",
+  "directors": [
+    "Zoya Akhtar"
+  ],
+  "actors": [
+    "Ranveer Singh",
+    "Alia Bhatt"
+  ],
+  "companies": [
+    "Excel Entertainment",
+    "Tiger Baby Films"
+  ],
+  "genres": [
+    "Musical",
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

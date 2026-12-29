@@ -1,0 +1,30 @@
+{
+  "movieId": "m079",
+  "title": "Selfiee",
+  "releaseDate": "2023-02-24",
+  "directors": [
+    "Raj Mehta"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Emraan Hashmi",
+    "Diana Penty",
+    "Nushrratt Bharuccha"
+  ],
+  "companies": [
+    "Star Studios",
+    "Dharma Productions",
+    "Prithviraj Productions",
+    "Magic Frames",
+    "Cape of Good Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

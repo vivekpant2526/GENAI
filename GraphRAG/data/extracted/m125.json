@@ -1,0 +1,28 @@
+{
+  "movieId": "m125",
+  "title": "Goodbye",
+  "releaseDate": "2022-10-07",
+  "directors": [
+    "Vikas Bahl"
+  ],
+  "actors": [
+    "Amitabh Bachchan",
+    "Rashmika Mandanna",
+    "Neena Gupta"
+  ],
+  "companies": [
+    "Balaji Motion Pictures",
+    "Good Co.",
+    "Saraswati Entertainment"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Grief"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

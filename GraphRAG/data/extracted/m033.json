@@ -1,0 +1,28 @@
+{
+  "movieId": "m033",
+  "title": "Son of Sardaar 2",
+  "releaseDate": "2025-08-01",
+  "directors": [
+    "Vijay Kumar Arora"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Mrunal Thakur",
+    "Ravi Kishan"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Devgn Films",
+    "YRV Studios"
+  ],
+  "genres": [
+    "Comedy",
+    "Action"
+  ],
+  "themes": [
+    "Deception",
+    "Family"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Son of Sardaar (2012)"
+}

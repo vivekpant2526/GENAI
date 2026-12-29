@@ -1,0 +1,30 @@
+{
+  "movieId": "m013",
+  "title": "Sky Force",
+  "releaseDate": "2025-01-24",
+  "directors": [
+    "Sandeep Kewlani",
+    "Abhishek Anil Kapur"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Veer Pahariya",
+    "Sara Ali Khan",
+    "Nimrat Kaur"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Maddock Films",
+    "Leo Films"
+  ],
+  "genres": [
+    "Action",
+    "War"
+  ],
+  "themes": [
+    "Patriotism",
+    "War"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

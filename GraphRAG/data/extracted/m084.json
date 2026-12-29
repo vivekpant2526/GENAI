@@ -1,0 +1,29 @@
+{
+  "movieId": "m084",
+  "title": "Bholaa",
+  "releaseDate": "2023-03-30",
+  "directors": [
+    "Ajay Devgn"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Tabu"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Reliance Entertainment",
+    "Dream Warrior Pictures",
+    "Devgn Films"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Family",
+    "Crime",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

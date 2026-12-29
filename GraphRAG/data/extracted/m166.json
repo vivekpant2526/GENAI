@@ -1,0 +1,32 @@
+{
+  "movieId": "m166",
+  "title": "Mulk",
+  "releaseDate": "2018-08-03",
+  "directors": [
+    "Anubhav Sinha"
+  ],
+  "actors": [
+    "Rishi Kapoor",
+    "Taapsee Pannu",
+    "Prateik Babbar",
+    "Rajat Kapoor",
+    "Ashutosh Rana",
+    "Manoj Pahwa",
+    "Neena Gupta"
+  ],
+  "companies": [
+    "Soham Rockstar Entertainment",
+    "Benaras Media Works"
+  ],
+  "genres": [
+    "Legal",
+    "Drama"
+  ],
+  "themes": [
+    "Justice",
+    "Identity",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

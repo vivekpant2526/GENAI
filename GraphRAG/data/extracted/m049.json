@@ -1,0 +1,29 @@
+{
+  "movieId": "m049",
+  "title": "Teri Baaton Mein Aisa Uljha Jiya",
+  "releaseDate": "2024-02-09",
+  "directors": [
+    "Amit Joshi",
+    "Aradhana Sah"
+  ],
+  "actors": [
+    "Shahid Kapoor",
+    "Kriti Sanon",
+    "Dharmendra",
+    "Dimple Kapadia"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Maddock Films"
+  ],
+  "genres": [
+    "Romance",
+    "Science Fiction"
+  ],
+  "themes": [
+    "Love",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

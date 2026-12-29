@@ -1,0 +1,26 @@
+{
+  "movieId": "m164",
+  "title": "Sanju",
+  "releaseDate": "2018-06-29",
+  "directors": [
+    "Rajkumar Hirani"
+  ],
+  "actors": [
+    "Ranbir Kapoor"
+  ],
+  "companies": [
+    "Fox Star Studios",
+    "Vinod Chopra Films",
+    "Rajkumar Hirani Films"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m171",
+  "title": "Andhadhun",
+  "releaseDate": "2018-10-05",
+  "directors": [
+    "Sriram Raghavan"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Tabu",
+    "Radhika Apte"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Matchbox Pictures"
+  ],
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "themes": [
+    "Deception",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,28 @@
+{
+  "movieId": "m028",
+  "title": "Maa",
+  "releaseDate": "2025-06-27",
+  "directors": [
+    "Vishal Furia"
+  ],
+  "actors": [
+    "Kajol",
+    "Ronit Roy",
+    "Indraneil Sengupta",
+    "Kherin Sharma"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Devgn Films",
+    "Panorama Studios"
+  ],
+  "genres": [
+    "Horror"
+  ],
+  "themes": [
+    "Supernatural",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

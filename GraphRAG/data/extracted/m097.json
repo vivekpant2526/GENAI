@@ -1,0 +1,28 @@
+{
+  "movieId": "m097",
+  "title": "12th Fail",
+  "releaseDate": "2023-10-27",
+  "directors": [
+    "Vidhu Vinod Chopra"
+  ],
+  "actors": [
+    "Vikrant Massey",
+    "Medha Shankr",
+    "Priyanshu Chatterjee",
+    "Harish Khanna"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Vinod Chopra Films"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

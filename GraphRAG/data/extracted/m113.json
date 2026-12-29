@@ -1,0 +1,25 @@
+{
+  "movieId": "m113",
+  "title": "Anek",
+  "releaseDate": "2022-05-27",
+  "directors": [
+    "Anubhav Sinha"
+  ],
+  "actors": [
+    "Ayushmann Khurrana"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Benaras Media Works"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Espionage",
+    "Identity"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

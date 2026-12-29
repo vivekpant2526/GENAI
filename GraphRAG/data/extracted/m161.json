@@ -1,0 +1,27 @@
+{
+  "movieId": "m161",
+  "title": "October",
+  "releaseDate": "2018-04-13",
+  "directors": [
+    "Shoojit Sircar"
+  ],
+  "actors": [
+    "Varun Dhawan",
+    "Banita Sandhu",
+    "Gitanjali Rao"
+  ],
+  "companies": [
+    "Rising Sun Films",
+    "Kino Works"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Grief"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

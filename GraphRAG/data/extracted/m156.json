@@ -1,0 +1,30 @@
+{
+  "movieId": "m156",
+  "title": "Padmaavat",
+  "releaseDate": "2018-01-25",
+  "directors": [
+    "Sanjay Leela Bhansali"
+  ],
+  "actors": [
+    "Deepika Padukone",
+    "Ranveer Singh",
+    "Shahid Kapoor",
+    "Aditi Rao Hydari"
+  ],
+  "companies": [
+    "Paramount Pictures",
+    "Viacom18 Studios",
+    "Bhansali Productions"
+  ],
+  "genres": [
+    "Historical",
+    "Drama"
+  ],
+  "themes": [
+    "History",
+    "War",
+    "Obsession"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

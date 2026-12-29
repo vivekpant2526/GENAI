@@ -1,0 +1,26 @@
+{
+  "movieId": "m103",
+  "title": "Badhaai Do",
+  "releaseDate": "2022-02-11",
+  "directors": [
+    "Harshavardhan Kulkarni"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Bhumi Pednekar"
+  ],
+  "companies": [
+    "Junglee Pictures"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Marriage",
+    "Identity",
+    "Social Change"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Badhaai Ho (2018)"
+}

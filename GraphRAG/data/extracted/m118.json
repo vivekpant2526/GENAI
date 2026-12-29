@@ -1,0 +1,29 @@
+{
+  "movieId": "m118",
+  "title": "Ek Villain Returns",
+  "releaseDate": "2022-07-29",
+  "directors": [
+    "Mohit Suri"
+  ],
+  "actors": [
+    "John Abraham",
+    "Arjun Kapoor",
+    "Disha Patani",
+    "Tara Sutaria"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Balaji Motion Pictures"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Love",
+    "Obsession"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Ek Villain (2014)"
+}

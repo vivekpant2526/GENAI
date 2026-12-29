@@ -1,0 +1,26 @@
+{
+  "movieId": "m061",
+  "title": "Munjya",
+  "releaseDate": "2024-06-07",
+  "directors": [
+    "Aditya Sarpotdar"
+  ],
+  "actors": [
+    "Sharvari",
+    "Abhay Verma",
+    "Mona Singh"
+  ],
+  "companies": [
+    "Maddock Films"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

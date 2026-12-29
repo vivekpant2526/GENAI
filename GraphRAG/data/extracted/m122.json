@@ -1,0 +1,32 @@
+{
+  "movieId": "m122",
+  "title": "Brahmastra: Part One - Shiva",
+  "releaseDate": "2022-09-09",
+  "directors": [
+    "Ayan Mukerji"
+  ],
+  "actors": [
+    "Ranbir Kapoor",
+    "Alia Bhatt",
+    "Amitabh Bachchan",
+    "Mouni Roy",
+    "Nagarjuna"
+  ],
+  "companies": [
+    "Star Studios",
+    "Dharma Productions",
+    "Prime Focus",
+    "Magic Wand Films"
+  ],
+  "genres": [
+    "Fantasy",
+    "Action"
+  ],
+  "themes": [
+    "Supernatural",
+    "Identity",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

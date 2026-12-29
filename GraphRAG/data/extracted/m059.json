@@ -1,0 +1,28 @@
+{
+  "movieId": "m059",
+  "title": "Srikanth",
+  "releaseDate": "2024-05-10",
+  "directors": [
+    "Tushar Hiranandani"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Jyothika",
+    "Alaya F",
+    "Sharad Kelkar"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Chalk N Cheese Films"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

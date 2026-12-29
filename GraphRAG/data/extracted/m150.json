@@ -1,0 +1,30 @@
+{
+  "movieId": "m150",
+  "title": "Bala",
+  "releaseDate": "2019-11-08",
+  "directors": [
+    "Amar Kaushik"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Bhumi Pednekar",
+    "Yami Gautam",
+    "Saurabh Shukla",
+    "Jaaved Jaaferi",
+    "Seema Pahwa"
+  ],
+  "companies": [
+    "Maddock Films",
+    "Jio Studios"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Identity",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

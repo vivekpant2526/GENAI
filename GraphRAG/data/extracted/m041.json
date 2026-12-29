@@ -1,0 +1,27 @@
+{
+  "movieId": "m041",
+  "title": "Thamma",
+  "releaseDate": "2025-10-21",
+  "directors": [
+    "Aditya Sarpotdar"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Rashmika Mandanna",
+    "Nawazuddin Siddiqui",
+    "Paresh Rawal"
+  ],
+  "companies": [
+    "Maddock Films"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m043",
+  "title": "De De Pyaar De 2",
+  "releaseDate": "2025-11-14",
+  "directors": [
+    "Anshul Sharma"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "R. Madhavan",
+    "Rakul Preet Singh"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Luv Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Family"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "De De Pyaar De (2019)"
+}

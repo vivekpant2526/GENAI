@@ -1,0 +1,30 @@
+{
+  "movieId": "m157",
+  "title": "Pad Man",
+  "releaseDate": "2018-02-09",
+  "directors": [
+    "R. Balki"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Sonam Kapoor",
+    "Radhika Apte"
+  ],
+  "companies": [
+    "Mrs Funnybones Movies",
+    "Columbia Pictures",
+    "KriArj Entertainment",
+    "Cape of Good Films",
+    "Hope Productions"
+  ],
+  "genres": [
+    "Biographical",
+    "Drama"
+  ],
+  "themes": [
+    "Social Change",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

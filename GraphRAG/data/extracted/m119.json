@@ -1,0 +1,30 @@
+{
+  "movieId": "m119",
+  "title": "Laal Singh Chaddha",
+  "releaseDate": "2022-08-11",
+  "directors": [
+    "Advait Chandan"
+  ],
+  "actors": [
+    "Aamir Khan",
+    "Kareena Kapoor Khan",
+    "Naga Chaitanya",
+    "Mona Singh"
+  ],
+  "companies": [
+    "Paramount Pictures",
+    "Viacom18 Studios",
+    "Aamir Khan Productions"
+  ],
+  "genres": [
+    "Drama",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "History",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

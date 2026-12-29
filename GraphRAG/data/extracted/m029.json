@@ -1,0 +1,32 @@
+{
+  "movieId": "m029",
+  "title": "Metro... In Dino",
+  "releaseDate": "2025-07-04",
+  "directors": [
+    "Anurag Basu"
+  ],
+  "actors": [
+    "Aditya Roy Kapur",
+    "Sara Ali Khan",
+    "Anupam Kher",
+    "Neena Gupta",
+    "Pankaj Tripathi",
+    "Konkona Sen Sharma",
+    "Ali Fazal",
+    "Fatima Sana Shaikh"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Anurag Basu Productions"
+  ],
+  "genres": [
+    "Romance",
+    "Musical"
+  ],
+  "themes": [
+    "Love",
+    "Marriage"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Life in a... Metro (2007)"
+}

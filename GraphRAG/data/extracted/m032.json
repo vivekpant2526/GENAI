@@ -1,0 +1,27 @@
+{
+  "movieId": "m032",
+  "title": "Dhadak 2",
+  "releaseDate": "2025-08-01",
+  "directors": [
+    "Shazia Iqbal"
+  ],
+  "actors": [
+    "Siddhant Chaturvedi",
+    "Triptii Dimri"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Dharma Productions",
+    "Cloud 9 Pictures"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Social Change"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Dhadak (2018)"
+}

@@ -1,0 +1,28 @@
+{
+  "movieId": "m139",
+  "title": "De De Pyaar De",
+  "releaseDate": "2019-05-17",
+  "directors": [
+    "Akiv Ali"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Tabu",
+    "Rakul Preet Singh",
+    "Jimmy Sheirgill"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Luv Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

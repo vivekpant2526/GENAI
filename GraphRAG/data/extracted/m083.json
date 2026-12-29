@@ -1,0 +1,28 @@
+{
+  "movieId": "m083",
+  "title": "Bheed",
+  "releaseDate": "2023-03-24",
+  "directors": [
+    "Anubhav Sinha"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Bhumi Pednekar",
+    "Dia Mirza",
+    "Ashutosh Rana",
+    "Pankaj Kapur"
+  ],
+  "companies": [
+    "Reliance Entertainment",
+    "Benaras Media Works"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Survival",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

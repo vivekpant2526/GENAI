@@ -1,0 +1,30 @@
+{
+  "movieId": "m023",
+  "title": "Ground Zero",
+  "releaseDate": "2025-04-25",
+  "directors": [
+    "Tejas Prabha Vijay Deoskar"
+  ],
+  "actors": [
+    "Emraan Hashmi",
+    "Sai Tamhankar",
+    "Zoya Hussain",
+    "Mukesh Tiwari",
+    "Lalit Prabhakar"
+  ],
+  "companies": [
+    "Excel Entertainment",
+    "Dreamzkrraft Entertainment",
+    "Talisman Films"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Patriotism",
+    "Espionage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,26 @@
+{
+  "movieId": "m025",
+  "title": "Bhool Chuk Maaf",
+  "releaseDate": "2025-05-23",
+  "directors": [
+    "Karan Sharma"
+  ],
+  "actors": [
+    "Rajkummar Rao",
+    "Wamiqa Gabbi"
+  ],
+  "companies": [
+    "Amazon MGM Studios",
+    "Maddock Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Marriage",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,30 @@
+{
+  "movieId": "m149",
+  "title": "Housefull 4",
+  "releaseDate": "2019-10-25",
+  "directors": [
+    "Farhad Samji"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Riteish Deshmukh",
+    "Bobby Deol",
+    "Kriti Sanon",
+    "Pooja Hegde",
+    "Kriti Kharbanda",
+    "Rana Daggubati"
+  ],
+  "companies": [
+    "Fox Star Studios",
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Marriage"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Housefull 3 (2016)"
+}

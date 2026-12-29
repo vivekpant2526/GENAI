@@ -1,0 +1,29 @@
+{
+  "movieId": "m160",
+  "title": "Baaghi 2",
+  "releaseDate": "2018-03-30",
+  "directors": [
+    "Ahmed Khan"
+  ],
+  "actors": [
+    "Tiger Shroff",
+    "Disha Patani",
+    "Manoj Bajpayee",
+    "Randeep Hooda",
+    "Prateik Babbar"
+  ],
+  "companies": [
+    "Fox Star Studios",
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Love",
+    "Crime"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Baaghi (2016)"
+}

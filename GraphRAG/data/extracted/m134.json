@@ -1,0 +1,28 @@
+{
+  "movieId": "m134",
+  "title": "Uri: The Surgical Strike",
+  "releaseDate": "2019-01-11",
+  "directors": [
+    "Aditya Dhar"
+  ],
+  "actors": [
+    "Vicky Kaushal",
+    "Mohit Raina",
+    "Paresh Rawal",
+    "Yami Gautam"
+  ],
+  "companies": [
+    "RSVP Movies",
+    "B62 Studios"
+  ],
+  "genres": [
+    "Action",
+    "War"
+  ],
+  "themes": [
+    "Patriotism",
+    "War"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

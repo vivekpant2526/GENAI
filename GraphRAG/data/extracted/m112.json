@@ -1,0 +1,27 @@
+{
+  "movieId": "m112",
+  "title": "Bhool Bhulaiyaa 2",
+  "releaseDate": "2022-05-20",
+  "directors": [
+    "Anees Bazmee"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Tabu",
+    "Kiara Advani"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Cine1 Studios"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Deception"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Bhool Bhulaiyaa (2007)"
+}

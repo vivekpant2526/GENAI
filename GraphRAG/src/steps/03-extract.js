@@ -23,6 +23,7 @@ Rules:
 - Copy names exactly as written.
 - Character names and real people in the plot are not actors.
 - A full stop that ends a sentence is not part of a name.
+- Themes: list only those named in the sentence starting "The main theme" or "The story deals with". Do not infer themes from the plot or genre.
 
 Text:
 ${text}`;

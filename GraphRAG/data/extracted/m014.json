@@ -1,0 +1,26 @@
+{
+  "movieId": "m014",
+  "title": "Deva",
+  "releaseDate": "2025-01-31",
+  "directors": [
+    "Rosshan Andrrews"
+  ],
+  "actors": [
+    "Shahid Kapoor",
+    "Pooja Hegde"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Roy Kapur Films"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Identity"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

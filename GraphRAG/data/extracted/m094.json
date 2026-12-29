@@ -1,0 +1,25 @@
+{
+  "movieId": "m094",
+  "title": "The Great Indian Family",
+  "releaseDate": "2023-09-22",
+  "directors": [
+    "Vijay Krishna Acharya"
+  ],
+  "actors": [
+    "Vicky Kaushal",
+    "Manushi Chhillar"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Identity",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m158",
+  "title": "Sonu Ke Titu Ki Sweety",
+  "releaseDate": "2018-02-23",
+  "directors": [
+    "Luv Ranjan"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Nushrratt Bharuccha",
+    "Sunny Singh"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Luv Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Friendship",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

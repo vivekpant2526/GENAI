@@ -1,0 +1,28 @@
+{
+  "movieId": "m175",
+  "title": "Simmba",
+  "releaseDate": "2018-12-28",
+  "directors": [
+    "Rohit Shetty"
+  ],
+  "actors": [
+    "Ranveer Singh",
+    "Sara Ali Khan",
+    "Sonu Sood"
+  ],
+  "companies": [
+    "Reliance Entertainment",
+    "Dharma Productions",
+    "Rohit Shetty Picturez"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Corruption",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

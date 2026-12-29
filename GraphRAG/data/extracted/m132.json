@@ -1,0 +1,26 @@
+{
+  "movieId": "m132",
+  "title": "An Action Hero",
+  "releaseDate": "2022-12-02",
+  "directors": [
+    "Anirudh Iyer"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Jaideep Ahlawat"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Colour Yellow Productions"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Revenge",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

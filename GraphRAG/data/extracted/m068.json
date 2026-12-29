@@ -1,0 +1,29 @@
+{
+  "movieId": "m068",
+  "title": "Stree 2",
+  "releaseDate": "2024-08-15",
+  "directors": [
+    "Amar Kaushik"
+  ],
+  "actors": [
+    "Shraddha Kapoor",
+    "Rajkummar Rao",
+    "Pankaj Tripathi",
+    "Aparshakti Khurana",
+    "Abhishek Banerjee"
+  ],
+  "companies": [
+    "Maddock Films",
+    "Jio Studios"
+  ],
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "themes": [
+    "Friendship",
+    "Supernatural"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Stree (2018)"
+}

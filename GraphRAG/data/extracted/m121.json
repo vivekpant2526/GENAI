@@ -1,0 +1,28 @@
+{
+  "movieId": "m121",
+  "title": "Dobaaraa",
+  "releaseDate": "2022-08-19",
+  "directors": [
+    "Anurag Kashyap"
+  ],
+  "actors": [
+    "Taapsee Pannu",
+    "Pavail Gulati"
+  ],
+  "companies": [
+    "Balaji Motion Pictures",
+    "Cult Movies",
+    "The Vermilion World",
+    "Athena ENM"
+  ],
+  "genres": [
+    "Mystery",
+    "Science Fiction"
+  ],
+  "themes": [
+    "Crime",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

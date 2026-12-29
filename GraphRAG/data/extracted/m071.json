@@ -1,0 +1,27 @@
+{
+  "movieId": "m071",
+  "title": "Jigra",
+  "releaseDate": "2024-10-11",
+  "directors": [
+    "Vasan Bala"
+  ],
+  "actors": [
+    "Alia Bhatt",
+    "Vedang Raina"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Dharma Productions",
+    "Eternal Sunshine Productions"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Family",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

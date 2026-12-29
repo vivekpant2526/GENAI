@@ -1,0 +1,28 @@
+{
+  "movieId": "m046",
+  "title": "Tu Meri Main Tera Main Tera Tu Meri",
+  "releaseDate": "2025-12-25",
+  "directors": [
+    "Sameer Vidwans"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Ananya Panday",
+    "Neena Gupta",
+    "Jackie Shroff"
+  ],
+  "companies": [
+    "Dharma Productions",
+    "Namah Pictures"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

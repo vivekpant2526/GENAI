@@ -1,0 +1,25 @@
+{
+  "movieId": "m082",
+  "title": "Zwigato",
+  "releaseDate": "2023-03-17",
+  "directors": [
+    "Nandita Das"
+  ],
+  "actors": [
+    "Kapil Sharma",
+    "Shahana Goswami"
+  ],
+  "companies": [
+    "Applause Entertainment",
+    "Nandita Das Initiatives"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Survival",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

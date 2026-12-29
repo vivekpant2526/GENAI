@@ -1,0 +1,28 @@
+{
+  "movieId": "m066",
+  "title": "Ulajh",
+  "releaseDate": "2024-08-02",
+  "directors": [
+    "Sudhanshu Saria"
+  ],
+  "actors": [
+    "Janhvi Kapoor",
+    "Gulshan Devaiah",
+    "Rajesh Tailang",
+    "Meiyang Chang",
+    "Roshan Mathew"
+  ],
+  "companies": [
+    "Junglee Pictures"
+  ],
+  "genres": [
+    "Spy",
+    "Thriller"
+  ],
+  "themes": [
+    "Espionage",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

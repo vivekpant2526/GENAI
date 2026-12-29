@@ -1,0 +1,29 @@
+{
+  "movieId": "m174",
+  "title": "Zero",
+  "releaseDate": "2018-12-21",
+  "directors": [
+    "Aanand L. Rai"
+  ],
+  "actors": [
+    "Shah Rukh Khan",
+    "Anushka Sharma",
+    "Katrina Kaif",
+    "Abhay Deol",
+    "Tigmanshu Dhulia"
+  ],
+  "companies": [
+    "Red Chillies Entertainment",
+    "Colour Yellow Productions"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,26 @@
+{
+  "movieId": "m086",
+  "title": "Zara Hatke Zara Bachke",
+  "releaseDate": "2023-06-02",
+  "directors": [
+    "Laxman Utekar"
+  ],
+  "actors": [
+    "Vicky Kaushal",
+    "Sara Ali Khan"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Maddock Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Marriage",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

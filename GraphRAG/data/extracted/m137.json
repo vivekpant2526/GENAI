@@ -1,0 +1,28 @@
+{
+  "movieId": "m137",
+  "title": "Badla",
+  "releaseDate": "2019-03-08",
+  "directors": [
+    "Sujoy Ghosh"
+  ],
+  "actors": [
+    "Amitabh Bachchan",
+    "Taapsee Pannu"
+  ],
+  "companies": [
+    "Red Chillies Entertainment",
+    "Azure Entertainment",
+    "Ael One"
+  ],
+  "genres": [
+    "Mystery",
+    "Thriller"
+  ],
+  "themes": [
+    "Revenge",
+    "Crime",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

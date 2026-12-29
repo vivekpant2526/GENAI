@@ -1,0 +1,26 @@
+{
+  "movieId": "m075",
+  "title": "I Want to Talk",
+  "releaseDate": "2024-11-22",
+  "directors": [
+    "Shoojit Sircar"
+  ],
+  "actors": [
+    "Abhishek Bachchan",
+    "Ahilya Bamroo",
+    "Johnny Lever"
+  ],
+  "companies": [
+    "Rising Sun Films",
+    "Kino Works"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Survival",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

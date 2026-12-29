@@ -1,0 +1,30 @@
+{
+  "movieId": "m092",
+  "title": "Dream Girl 2",
+  "releaseDate": "2023-08-25",
+  "directors": [
+    "Raaj Shaandilyaa"
+  ],
+  "actors": [
+    "Ayushmann Khurrana",
+    "Ananya Panday",
+    "Annu Kapoor",
+    "Paresh Rawal",
+    "Vijay Raaz",
+    "Rajpal Yadav",
+    "Manjot Singh",
+    "Abhishek Banerjee"
+  ],
+  "companies": [
+    "Balaji Motion Pictures"
+  ],
+  "genres": [
+    "Comedy"
+  ],
+  "themes": [
+    "Deception",
+    "Love"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Dream Girl (2019)"
+}

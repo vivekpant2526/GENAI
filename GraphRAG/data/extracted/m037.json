@@ -1,0 +1,30 @@
+{
+  "movieId": "m037",
+  "title": "Jolly LLB 3",
+  "releaseDate": "2025-09-19",
+  "directors": [
+    "Subhash Kapoor"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Arshad Warsi",
+    "Saurabh Shukla",
+    "Huma Qureshi",
+    "Amrita Rao",
+    "Gajraj Rao"
+  ],
+  "companies": [
+    "Star Studio18",
+    "Kangra Talkies"
+  ],
+  "genres": [
+    "Legal",
+    "Comedy"
+  ],
+  "themes": [
+    "Justice",
+    "Corruption"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Jolly LLB 2 (2017)"
+}

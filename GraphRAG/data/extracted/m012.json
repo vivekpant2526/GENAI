@@ -1,0 +1,30 @@
+{
+  "movieId": "m012",
+  "title": "Azaad",
+  "releaseDate": "2025-01-17",
+  "directors": [
+    "Abhishek Kapoor"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Diana Penty",
+    "Aaman Devgan",
+    "Rasha Thadani",
+    "Mohit Malik",
+    "Piyush Mishra"
+  ],
+  "companies": [
+    "RSVP Movies",
+    "Guy in the Sky Pictures"
+  ],
+  "genres": [
+    "Historical",
+    "Adventure"
+  ],
+  "themes": [
+    "History",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

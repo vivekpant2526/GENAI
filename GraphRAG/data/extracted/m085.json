@@ -1,0 +1,29 @@
+{
+  "movieId": "m085",
+  "title": "Kisi Ka Bhai Kisi Ki Jaan",
+  "releaseDate": "2023-04-21",
+  "directors": [
+    "Farhad Samji"
+  ],
+  "actors": [
+    "Salman Khan",
+    "Pooja Hegde",
+    "Venkatesh",
+    "Shehnaaz Gill",
+    "Jagapathi Babu"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Salman Khan Films"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Family",
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

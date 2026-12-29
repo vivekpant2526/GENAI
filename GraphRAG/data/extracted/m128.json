@@ -1,0 +1,26 @@
+{
+  "movieId": "m128",
+  "title": "Phone Bhoot",
+  "releaseDate": "2022-11-04",
+  "directors": [
+    "Gurmmeet Singh"
+  ],
+  "actors": [
+    "Katrina Kaif",
+    "Ishaan Khatter",
+    "Siddhant Chaturvedi"
+  ],
+  "companies": [
+    "Excel Entertainment"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

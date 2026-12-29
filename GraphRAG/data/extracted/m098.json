@@ -1,0 +1,22 @@
+{
+  "movieId": "m098",
+  "title": "Tejas",
+  "releaseDate": "2023-10-27",
+  "directors": [
+    "Sarvesh Mewara"
+  ],
+  "actors": [
+    "Kangana Ranaut"
+  ],
+  "companies": [
+    "RSVP Movies"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "themes": [
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

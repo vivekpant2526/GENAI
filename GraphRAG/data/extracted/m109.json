@@ -1,0 +1,26 @@
+{
+  "movieId": "m109",
+  "title": "Heropanti 2",
+  "releaseDate": "2022-04-29",
+  "directors": [
+    "Ahmed Khan"
+  ],
+  "actors": [
+    "Tiger Shroff",
+    "Nawazuddin Siddiqui",
+    "Tara Sutaria"
+  ],
+  "companies": [
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Romance"
+  ],
+  "themes": [
+    "Crime",
+    "Love"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Heropanti (2014)"
+}

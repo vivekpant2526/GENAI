@@ -1,0 +1,33 @@
+{
+  "movieId": "m067",
+  "title": "Khel Khel Mein",
+  "releaseDate": "2024-08-15",
+  "directors": [
+    "Mudassar Aziz"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Taapsee Pannu",
+    "Fardeen Khan",
+    "Vaani Kapoor",
+    "Ammy Virk",
+    "Pragya Jaiswal",
+    "Aditya Seal"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Wakaoo Films",
+    "White World Production"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Friendship",
+    "Marriage",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

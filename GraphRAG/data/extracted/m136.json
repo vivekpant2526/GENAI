@@ -1,0 +1,30 @@
+{
+  "movieId": "m136",
+  "title": "Luka Chuppi",
+  "releaseDate": "2019-03-01",
+  "directors": [
+    "Laxman Utekar"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Kriti Sanon",
+    "Aparshakti Khurana",
+    "Pankaj Tripathi",
+    "Vinay Pathak"
+  ],
+  "companies": [
+    "Maddock Films",
+    "Jio Studios"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love",
+    "Marriage",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

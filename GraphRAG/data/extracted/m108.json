@@ -1,0 +1,29 @@
+{
+  "movieId": "m108",
+  "title": "Jersey",
+  "releaseDate": "2022-04-22",
+  "directors": [
+    "Gowtam Tinnanuri"
+  ],
+  "actors": [
+    "Shahid Kapoor",
+    "Mrunal Thakur",
+    "Pankaj Kapur"
+  ],
+  "companies": [
+    "Allu Entertainment",
+    "Dil Raju Production",
+    "Sithara Entertainments",
+    "Brat Films"
+  ],
+  "genres": [
+    "Sports",
+    "Drama"
+  ],
+  "themes": [
+    "Sports",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

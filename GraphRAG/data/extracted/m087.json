@@ -1,0 +1,29 @@
+{
+  "movieId": "m087",
+  "title": "Satyaprem Ki Katha",
+  "releaseDate": "2023-06-29",
+  "directors": [
+    "Sameer Vidwans"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Kiara Advani",
+    "Gajraj Rao",
+    "Supriya Pathak"
+  ],
+  "companies": [
+    "Namah Pictures",
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Marriage",
+    "Love",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

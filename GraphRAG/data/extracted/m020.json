@@ -1,0 +1,29 @@
+{
+  "movieId": "m020",
+  "title": "Sikandar",
+  "releaseDate": "2025-03-30",
+  "directors": [
+    "A. R. Murugadoss"
+  ],
+  "actors": [
+    "Salman Khan",
+    "Rashmika Mandanna",
+    "Kajal Aggarwal",
+    "Sathyaraj",
+    "Prateik Babbar"
+  ],
+  "companies": [
+    "Nadiadwala Grandson Entertainment",
+    "Salman Khan Films"
+  ],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "themes": [
+    "Grief",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

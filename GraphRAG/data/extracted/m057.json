@@ -1,0 +1,29 @@
+{
+  "movieId": "m057",
+  "title": "Maidaan",
+  "releaseDate": "2024-04-11",
+  "directors": [
+    "Amit Sharma"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Priyamani",
+    "Gajraj Rao"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Bayview Projects",
+    "Fresh Lime Films"
+  ],
+  "genres": [
+    "Sports",
+    "Biographical"
+  ],
+  "themes": [
+    "Sports",
+    "Ambition",
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

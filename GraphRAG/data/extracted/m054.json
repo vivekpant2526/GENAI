@@ -1,0 +1,28 @@
+{
+  "movieId": "m054",
+  "title": "Madgaon Express",
+  "releaseDate": "2024-03-22",
+  "directors": [
+    "Kunal Khemu"
+  ],
+  "actors": [
+    "Divyenndu",
+    "Pratik Gandhi",
+    "Avinash Tiwary",
+    "Nora Fatehi",
+    "Upendra Limaye",
+    "Chhaya Kadam"
+  ],
+  "companies": [
+    "Excel Entertainment"
+  ],
+  "genres": [
+    "Comedy"
+  ],
+  "themes": [
+    "Friendship",
+    "Crime"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

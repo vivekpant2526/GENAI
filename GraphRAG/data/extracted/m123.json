@@ -1,0 +1,28 @@
+{
+  "movieId": "m123",
+  "title": "Chup: Revenge of the Artist",
+  "releaseDate": "2022-09-23",
+  "directors": [
+    "R. Balki"
+  ],
+  "actors": [
+    "Sunny Deol",
+    "Dulquer Salmaan",
+    "Pooja Bhatt",
+    "Shreya Dhanwanthary"
+  ],
+  "companies": [
+    "Pen Studios",
+    "Hope Productions"
+  ],
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Revenge"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

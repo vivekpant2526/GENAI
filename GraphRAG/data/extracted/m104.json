@@ -1,0 +1,30 @@
+{
+  "movieId": "m104",
+  "title": "Gangubai Kathiawadi",
+  "releaseDate": "2022-02-25",
+  "directors": [
+    "Sanjay Leela Bhansali"
+  ],
+  "actors": [
+    "Alia Bhatt",
+    "Ajay Devgn",
+    "Shantanu Maheshwari",
+    "Vijay Raaz",
+    "Seema Pahwa",
+    "Varun Kapoor"
+  ],
+  "companies": [
+    "Pen Studios",
+    "Bhansali Productions"
+  ],
+  "genres": [
+    "Biographical",
+    "Crime"
+  ],
+  "themes": [
+    "Social Change",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,31 @@
+{
+  "movieId": "m102",
+  "title": "Dunki",
+  "releaseDate": "2023-12-21",
+  "directors": [
+    "Rajkumar Hirani"
+  ],
+  "actors": [
+    "Shah Rukh Khan",
+    "Taapsee Pannu",
+    "Vicky Kaushal",
+    "Boman Irani",
+    "Vikram Kochhar",
+    "Anil Grover"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Red Chillies Entertainment",
+    "Rajkumar Hirani Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Friendship",
+    "Survival"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

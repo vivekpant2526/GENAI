@@ -1,0 +1,29 @@
+{
+  "movieId": "m090",
+  "title": "OMG 2",
+  "releaseDate": "2023-08-11",
+  "directors": [
+    "Amit Rai"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Pankaj Tripathi",
+    "Yami Gautam",
+    "Arun Govil"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Cape of Good Films",
+    "Wakaoo Films"
+  ],
+  "genres": [
+    "Comedy",
+    "Legal"
+  ],
+  "themes": [
+    "Family",
+    "Social Change"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "OMG: Oh My God! (2012)"
+}

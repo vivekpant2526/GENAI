@@ -1,0 +1,24 @@
+{
+  "movieId": "m035",
+  "title": "Param Sundari",
+  "releaseDate": "2025-08-29",
+  "directors": [
+    "Tushar Jalota"
+  ],
+  "actors": [
+    "Sidharth Malhotra",
+    "Janhvi Kapoor"
+  ],
+  "companies": [
+    "Maddock Films"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Love"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

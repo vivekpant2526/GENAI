@@ -1,0 +1,26 @@
+{
+  "movieId": "m131",
+  "title": "Bhediya",
+  "releaseDate": "2022-11-25",
+  "directors": [
+    "Amar Kaushik"
+  ],
+  "actors": [
+    "Varun Dhawan",
+    "Kriti Sanon"
+  ],
+  "companies": [
+    "Maddock Films",
+    "Jio Studios"
+  ],
+  "genres": [
+    "Horror",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Friendship"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

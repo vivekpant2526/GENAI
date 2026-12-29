@@ -1,0 +1,27 @@
+{
+  "movieId": "m063",
+  "title": "Sarfira",
+  "releaseDate": "2024-07-12",
+  "directors": [
+    "Sudha Kongara"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Paresh Rawal",
+    "Radhika Madan"
+  ],
+  "companies": [
+    "Cape of Good Films",
+    "2D Entertainment",
+    "Abundantia Entertainment"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

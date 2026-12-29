@@ -1,0 +1,29 @@
+{
+  "movieId": "m069",
+  "title": "Vedaa",
+  "releaseDate": "2024-08-15",
+  "directors": [
+    "Nikkhil Advani"
+  ],
+  "actors": [
+    "John Abraham",
+    "Sharvari",
+    "Abhishek Banerjee",
+    "Ashish Vidyarthi"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Emmay Entertainment",
+    "JA Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "themes": [
+    "Justice",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

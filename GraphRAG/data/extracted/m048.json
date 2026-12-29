@@ -1,0 +1,29 @@
+{
+  "movieId": "m048",
+  "title": "Fighter",
+  "releaseDate": "2024-01-25",
+  "directors": [
+    "Siddharth Anand"
+  ],
+  "actors": [
+    "Hrithik Roshan",
+    "Deepika Padukone",
+    "Anil Kapoor",
+    "Karan Singh Grover",
+    "Akshay Oberoi",
+    "Sanjeeda Sheikh"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Marflix Pictures"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "themes": [
+    "Patriotism",
+    "War"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

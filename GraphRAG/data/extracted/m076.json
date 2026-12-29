@@ -1,0 +1,29 @@
+{
+  "movieId": "m076",
+  "title": "Baby John",
+  "releaseDate": "2024-12-25",
+  "directors": [
+    "Kalees"
+  ],
+  "actors": [
+    "Varun Dhawan",
+    "Keerthy Suresh",
+    "Wamiqa Gabbi",
+    "Jackie Shroff",
+    "Sanya Malhotra"
+  ],
+  "companies": [
+    "Jio Studios",
+    "Cine1 Studios",
+    "A for Apple Productions"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "themes": [
+    "Revenge",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

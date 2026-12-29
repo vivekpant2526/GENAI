@@ -1,0 +1,29 @@
+{
+  "movieId": "m140",
+  "title": "Bharat",
+  "releaseDate": "2019-06-05",
+  "directors": [
+    "Ali Abbas Zafar"
+  ],
+  "actors": [
+    "Salman Khan",
+    "Katrina Kaif",
+    "Tabu",
+    "Sunil Grover",
+    "Disha Patani"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Salman Khan Films",
+    "Reel Life Productions"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "History"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

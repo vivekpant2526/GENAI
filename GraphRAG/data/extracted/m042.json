@@ -1,0 +1,28 @@
+{
+  "movieId": "m042",
+  "title": "Haq",
+  "releaseDate": "2025-11-07",
+  "directors": [
+    "Suparn Verma"
+  ],
+  "actors": [
+    "Yami Gautam",
+    "Emraan Hashmi"
+  ],
+  "companies": [
+    "Junglee Pictures",
+    "Insomnia Films",
+    "Baweja Studios"
+  ],
+  "genres": [
+    "Legal",
+    "Drama"
+  ],
+  "themes": [
+    "Justice",
+    "Marriage",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,33 @@
+{
+  "movieId": "m146",
+  "title": "Chhichhore",
+  "releaseDate": "2019-09-06",
+  "directors": [
+    "Nitesh Tiwari"
+  ],
+  "actors": [
+    "Sushant Singh Rajput",
+    "Shraddha Kapoor",
+    "Varun Sharma",
+    "Tahir Raj Bhasin",
+    "Naveen Polishetty",
+    "Tushar Pandey",
+    "Prateik Babbar"
+  ],
+  "companies": [
+    "Fox Star Studios",
+    "Nadiadwala Grandson Entertainment",
+    "Earthsky Pictures"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Friendship",
+    "Family",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

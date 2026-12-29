@@ -1,0 +1,28 @@
+{
+  "movieId": "m089",
+  "title": "Gadar 2",
+  "releaseDate": "2023-08-11",
+  "directors": [
+    "Anil Sharma"
+  ],
+  "actors": [
+    "Sunny Deol",
+    "Ameesha Patel",
+    "Utkarsh Sharma"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Anil Sharma Productions",
+    "MM Movies"
+  ],
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Patriotism"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Gadar: Ek Prem Katha (2001)"
+}

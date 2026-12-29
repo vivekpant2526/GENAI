@@ -1,0 +1,28 @@
+{
+  "movieId": "m036",
+  "title": "Baaghi 4",
+  "releaseDate": "2025-09-05",
+  "directors": [
+    "A. Harsha"
+  ],
+  "actors": [
+    "Tiger Shroff",
+    "Sanjay Dutt",
+    "Sonam Bajwa",
+    "Harnaaz Sandhu"
+  ],
+  "companies": [
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Love",
+    "Grief",
+    "Revenge"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Baaghi 3 (2020)"
+}

@@ -1,0 +1,27 @@
+{
+  "movieId": "m152",
+  "title": "Pati Patni Aur Woh",
+  "releaseDate": "2019-12-06",
+  "directors": [
+    "Mudassar Aziz"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Bhumi Pednekar",
+    "Ananya Panday"
+  ],
+  "companies": [
+    "T-Series Films",
+    "B. R. Studios"
+  ],
+  "genres": [
+    "Romance",
+    "Comedy"
+  ],
+  "themes": [
+    "Marriage",
+    "Deception"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

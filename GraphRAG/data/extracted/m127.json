@@ -1,0 +1,29 @@
+{
+  "movieId": "m127",
+  "title": "Thank God",
+  "releaseDate": "2022-10-25",
+  "directors": [
+    "Indra Kumar"
+  ],
+  "actors": [
+    "Ajay Devgn",
+    "Sidharth Malhotra",
+    "Rakul Preet Singh"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Maruti International",
+    "Soham Rockstar Entertainment",
+    "Sri Adhikari Brothers"
+  ],
+  "genres": [
+    "Fantasy",
+    "Comedy"
+  ],
+  "themes": [
+    "Supernatural",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

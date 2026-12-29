@@ -1,0 +1,26 @@
+{
+  "movieId": "m153",
+  "title": "Mardaani 2",
+  "releaseDate": "2019-12-13",
+  "directors": [
+    "Gopi Puthran"
+  ],
+  "actors": [
+    "Rani Mukerji",
+    "Vishal Jethwa",
+    "Jisshu Sengupta"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Crime",
+    "Justice"
+  ],
+  "sequelType": "sequel",
+  "sequelTo": "Mardaani (2014)"
+}

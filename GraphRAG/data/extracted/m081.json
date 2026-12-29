@@ -1,0 +1,25 @@
+{
+  "movieId": "m081",
+  "title": "Mrs. Chatterjee vs Norway",
+  "releaseDate": "2023-03-17",
+  "directors": [
+    "Ashima Chibber"
+  ],
+  "actors": [
+    "Rani Mukerji"
+  ],
+  "companies": [
+    "Zee Studios",
+    "Emmay Entertainment"
+  ],
+  "genres": [
+    "Legal",
+    "Drama"
+  ],
+  "themes": [
+    "Family",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

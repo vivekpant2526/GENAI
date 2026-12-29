@@ -1,0 +1,25 @@
+{
+  "movieId": "m027",
+  "title": "Sitaare Zameen Par",
+  "releaseDate": "2025-06-20",
+  "directors": [
+    "R. S. Prasanna"
+  ],
+  "actors": [
+    "Aamir Khan",
+    "Genelia Deshmukh"
+  ],
+  "companies": [
+    "Aamir Khan Productions"
+  ],
+  "genres": [
+    "Sports",
+    "Comedy"
+  ],
+  "themes": [
+    "Sports",
+    "Social Change"
+  ],
+  "sequelType": "spiritual_sequel",
+  "sequelTo": "Taare Zameen Par (2007)"
+}

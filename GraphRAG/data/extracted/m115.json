@@ -1,0 +1,30 @@
+{
+  "movieId": "m115",
+  "title": "Jugjugg Jeeyo",
+  "releaseDate": "2022-06-24",
+  "directors": [
+    "Raj Mehta"
+  ],
+  "actors": [
+    "Varun Dhawan",
+    "Kiara Advani",
+    "Anil Kapoor",
+    "Neetu Kapoor",
+    "Prajakta Koli",
+    "Maniesh Paul"
+  ],
+  "companies": [
+    "Viacom18 Studios",
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "themes": [
+    "Marriage",
+    "Family"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

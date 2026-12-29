@@ -1,0 +1,29 @@
+{
+  "movieId": "m105",
+  "title": "Jhund",
+  "releaseDate": "2022-03-04",
+  "directors": [
+    "Nagraj Manjule"
+  ],
+  "actors": [
+    "Amitabh Bachchan",
+    "Akash Thosar",
+    "Rinku Rajguru"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Tandav Film Entertainment",
+    "Cloud 9 Pictures",
+    "Aatpaat Films"
+  ],
+  "genres": [
+    "Sports",
+    "Drama"
+  ],
+  "themes": [
+    "Sports",
+    "Social Change"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

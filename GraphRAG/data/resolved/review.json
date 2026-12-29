@@ -1,0 +1,23 @@
+[
+  {
+    "type": "person",
+    "a": "Pulkit",
+    "b": "Pulkit Samrat",
+    "score": 0.46,
+    "sharedMovies": 0
+  },
+  {
+    "type": "company",
+    "a": "JA Entertainment",
+    "b": "2D Entertainment",
+    "score": 0.88,
+    "sharedMovies": 0
+  },
+  {
+    "type": "company",
+    "a": "Star Studios",
+    "b": "Fox Star Studios",
+    "score": 0.75,
+    "sharedMovies": 0
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "movieId": "m093",
+  "title": "Jawan",
+  "releaseDate": "2023-09-07",
+  "directors": [
+    "Atlee"
+  ],
+  "actors": [
+    "Shah Rukh Khan",
+    "Nayanthara",
+    "Vijay Sethupathi",
+    "Priyamani",
+    "Sanya Malhotra",
+    "Deepika Padukone"
+  ],
+  "companies": [
+    "Red Chillies Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Thriller"
+  ],
+  "themes": [
+    "Revenge",
+    "Corruption",
+    "Justice"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

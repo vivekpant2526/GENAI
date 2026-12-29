@@ -1,0 +1,27 @@
+{
+  "movieId": "m106",
+  "title": "Bachchhan Paandey",
+  "releaseDate": "2022-03-18",
+  "directors": [
+    "Farhad Samji"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Kriti Sanon",
+    "Jacqueline Fernandez",
+    "Arshad Warsi"
+  ],
+  "companies": [
+    "Nadiadwala Grandson Entertainment"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Crime",
+    "Ambition"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

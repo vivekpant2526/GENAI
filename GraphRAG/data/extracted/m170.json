@@ -1,0 +1,28 @@
+{
+  "movieId": "m170",
+  "title": "Manmarziyaan",
+  "releaseDate": "2018-09-14",
+  "directors": [
+    "Anurag Kashyap"
+  ],
+  "actors": [
+    "Abhishek Bachchan",
+    "Taapsee Pannu",
+    "Vicky Kaushal"
+  ],
+  "companies": [
+    "Eros International",
+    "Colour Yellow Productions",
+    "Phantom Films"
+  ],
+  "genres": [
+    "Romance",
+    "Drama"
+  ],
+  "themes": [
+    "Love",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

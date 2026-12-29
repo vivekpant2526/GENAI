@@ -1,0 +1,31 @@
+{
+  "movieId": "m078",
+  "title": "Shehzada",
+  "releaseDate": "2023-02-17",
+  "directors": [
+    "Rohit Dhawan"
+  ],
+  "actors": [
+    "Kartik Aaryan",
+    "Kriti Sanon",
+    "Paresh Rawal",
+    "Manisha Koirala"
+  ],
+  "companies": [
+    "T-Series Films",
+    "Allu Entertainment",
+    "Haarika & Hassine Creations",
+    "Ramara Films",
+    "Brat Films"
+  ],
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "themes": [
+    "Family",
+    "Identity"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

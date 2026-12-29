@@ -1,0 +1,29 @@
+{
+  "movieId": "m050",
+  "title": "Article 370",
+  "releaseDate": "2024-02-23",
+  "directors": [
+    "Aditya Suhas Jambhale"
+  ],
+  "actors": [
+    "Yami Gautam",
+    "Priyamani",
+    "Arun Govil",
+    "Vaibhav Tatwawadi",
+    "Kiran Karmarkar"
+  ],
+  "companies": [
+    "Jio Studios",
+    "B62 Studios"
+  ],
+  "genres": [
+    "Thriller",
+    "Drama"
+  ],
+  "themes": [
+    "Patriotism",
+    "Espionage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

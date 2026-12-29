@@ -1,0 +1,26 @@
+{
+  "movieId": "m077",
+  "title": "Pathaan",
+  "releaseDate": "2023-01-25",
+  "directors": [
+    "Siddharth Anand"
+  ],
+  "actors": [
+    "Shah Rukh Khan",
+    "Deepika Padukone",
+    "John Abraham"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Spy"
+  ],
+  "themes": [
+    "Espionage",
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

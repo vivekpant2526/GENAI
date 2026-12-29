@@ -1,0 +1,26 @@
+{
+  "movieId": "m148",
+  "title": "War",
+  "releaseDate": "2019-10-02",
+  "directors": [
+    "Siddharth Anand"
+  ],
+  "actors": [
+    "Hrithik Roshan",
+    "Tiger Shroff",
+    "Vaani Kapoor"
+  ],
+  "companies": [
+    "Yash Raj Films"
+  ],
+  "genres": [
+    "Action",
+    "Spy"
+  ],
+  "themes": [
+    "Espionage",
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

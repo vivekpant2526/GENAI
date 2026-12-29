@@ -1,0 +1,27 @@
+{
+  "movieId": "m162",
+  "title": "Raazi",
+  "releaseDate": "2018-05-11",
+  "directors": [
+    "Meghna Gulzar"
+  ],
+  "actors": [
+    "Alia Bhatt",
+    "Vicky Kaushal"
+  ],
+  "companies": [
+    "Junglee Pictures",
+    "Dharma Productions"
+  ],
+  "genres": [
+    "Spy",
+    "Thriller"
+  ],
+  "themes": [
+    "Espionage",
+    "Patriotism",
+    "Marriage"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

@@ -1,0 +1,28 @@
+{
+  "movieId": "m167",
+  "title": "Gold",
+  "releaseDate": "2018-08-15",
+  "directors": [
+    "Reema Kagti"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Kunal Kapoor",
+    "Mouni Roy",
+    "Amit Sadh"
+  ],
+  "companies": [
+    "Excel Entertainment"
+  ],
+  "genres": [
+    "Sports",
+    "Historical"
+  ],
+  "themes": [
+    "Sports",
+    "Patriotism",
+    "History"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}

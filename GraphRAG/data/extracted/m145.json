@@ -1,0 +1,31 @@
+{
+  "movieId": "m145",
+  "title": "Mission Mangal",
+  "releaseDate": "2019-08-15",
+  "directors": [
+    "Jagan Shakti"
+  ],
+  "actors": [
+    "Akshay Kumar",
+    "Vidya Balan",
+    "Sonakshi Sinha",
+    "Taapsee Pannu",
+    "Kirti Kulhari",
+    "Nithya Menen",
+    "Sharman Joshi"
+  ],
+  "companies": [
+    "Fox Star Studios",
+    "Cape of Good Films",
+    "Hope Productions"
+  ],
+  "genres": [
+    "Drama"
+  ],
+  "themes": [
+    "Ambition",
+    "Patriotism"
+  ],
+  "sequelType": "none",
+  "sequelTo": ""
+}
